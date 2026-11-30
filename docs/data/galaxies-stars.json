@@ -1,0 +1,819 @@
+[
+  {
+    "id": "galaxy-ngc1275",
+    "name": "NGC 1275",
+    "aliases": [
+      "NGC1275",
+      "Perseus A",
+      "3C 84",
+      "英仙座A"
+    ],
+    "category": "galaxy",
+    "subtype": "活动星系 · 巨椭圆星系",
+    "ra": 49.95066662585,
+    "dec": 41.51169690301,
+    "fov": 0.16,
+    "summary": "英仙座星系团中心的活跃星系，超大质量黑洞影响着周围气体。高分辨率影像可见纤细发光气丝；普通巡天中先寻找较大的柔和星系轮廓。",
+    "sourceUrl": "https://science.nasa.gov/missions/hubble/hubble-sees-magnetic-monster-in-erupting-galaxy/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+1275",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-ngc1272",
+    "name": "NGC 1272",
+    "aliases": [
+      "NGC1272"
+    ],
+    "category": "galaxy",
+    "subtype": "巨椭圆星系",
+    "ra": 49.83875,
+    "dec": 41.49059166667,
+    "fov": 0.15,
+    "summary": "英仙座星系团中一座明亮的巨椭圆星系，外观比旋涡星系平滑。研究人员结合欧几里得影像与恒星运动，分析它的核心结构和中心黑洞。",
+    "sourceUrl": "https://arxiv.org/abs/2411.01927",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+1272",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-ngc1277",
+    "name": "NGC 1277",
+    "aliases": [
+      "NGC1277"
+    ],
+    "category": "galaxy",
+    "subtype": "透镜状星系 · 古老恒星族群",
+    "ra": 49.96452267813,
+    "dec": 41.57359289979,
+    "fov": 0.07,
+    "summary": "这座紧凑星系被视为早期宇宙的遗存，主要由古老恒星构成。它周围以红色球状星团为主，与近邻的差异为研究星系如何停止成长提供线索。",
+    "sourceUrl": "https://science.nasa.gov/asset/hubble/galaxy-ngc-1277/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+1277",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-ngc1278",
+    "name": "NGC 1278",
+    "aliases": [
+      "NGC1278"
+    ],
+    "category": "galaxy",
+    "subtype": "椭圆星系",
+    "ra": 49.97554603964,
+    "dec": 41.56340933124,
+    "fov": 0.07,
+    "summary": "它在天空投影上紧邻NGC 1277，周围却同时拥有红、蓝两类球状星团。把两座星系放在同一视野中，可以认识相似外观背后不同的成长经历。",
+    "sourceUrl": "https://science.nasa.gov/asset/hubble/ngc-1277-globular-clusters-comparison/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+1278",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-ngc6552",
+    "name": "NGC 6552",
+    "aliases": [
+      "NGC6552"
+    ],
+    "category": "galaxy",
+    "subtype": "旋涡星系 · 塞弗特2型活动核",
+    "ra": 270.03021597824,
+    "dec": 66.61510009533,
+    "fov": 0.09,
+    "summary": "它在天图上靠近猫眼星云，实际是遥远的背景星系。中心活动核受到尘埃和气体遮挡，韦布中红外光谱让研究人员得以探查核区的气体外流。",
+    "sourceUrl": "https://arxiv.org/abs/2209.01695",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+6552",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-ngc6505",
+    "name": "NGC 6505",
+    "aliases": [
+      "NGC6505",
+      "NGC 6505 爱因斯坦环"
+    ],
+    "category": "galaxy",
+    "subtype": "椭圆星系 · 强引力透镜",
+    "ra": 267.78085416667,
+    "dec": 65.53077777778,
+    "fov": 0.045,
+    "summary": "欧几里得在这座前景星系中心附近发现了明亮的爱因斯坦环。环上的光来自更远的背景星系，被前景星系的引力弯曲和放大，并非本身的恒星圆环。",
+    "sourceUrl": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-discovers-a-stunning-einstein-ring",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+6505+%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6%E7%8E%AF",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-ngc6744",
+    "name": "NGC 6744",
+    "aliases": [
+      "NGC6744"
+    ],
+    "category": "galaxy",
+    "subtype": "旋涡星系",
+    "ra": 287.44222331271,
+    "dec": -63.85747141084,
+    "fov": 0.55,
+    "summary": "明亮中心向外展开宽阔旋臂，臂上交织着羽毛般的细长尘埃纹路。欧几里得的大视野容纳整个星系，帮助研究恒星形成与气体、尘埃之间的关系。",
+    "sourceUrl": "https://www.esa.int/media/euclid-s-new-image-of-spiral-galaxy-ngc-6744-en-378167",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+6744",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-ic342",
+    "name": "IC 342",
+    "aliases": [
+      "IC342",
+      "Caldwell 5",
+      "C5"
+    ],
+    "category": "galaxy",
+    "subtype": "旋涡星系",
+    "ra": 56.70214166667,
+    "dec": 68.09610555556,
+    "fov": 0.65,
+    "summary": "这座旋涡星系藏在银河系前景恒星与尘埃之后，可见光中不容易看清。欧几里得的近红外观测穿透部分遮挡，让旋臂和中心区显露得更清楚。",
+    "sourceUrl": "https://www.esa.int/media/euclid-s-view-of-spiral-galaxy-ic-342-en-378047",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=IC+342",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-ngc6822",
+    "name": "NGC 6822",
+    "aliases": [
+      "NGC6822",
+      "Barnard’s Galaxy",
+      "Barnard Galaxy",
+      "巴纳德星系"
+    ],
+    "category": "galaxy",
+    "subtype": "不规则矮星系",
+    "ra": 296.2341625,
+    "dec": -14.79758055556,
+    "fov": 0.65,
+    "summary": "这座本星系群成员没有整齐的旋臂，恒星分布显得松散而不规则。它较低的重元素含量，使其成为研究恒星形成以及早期星系环境的近邻样本。",
+    "sourceUrl": "https://www.esa.int/media/euclid-s-view-of-irregular-galaxy-ngc-6822-en-378053",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+6822",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-m31",
+    "name": "仙女座星系",
+    "aliases": [
+      "M31",
+      "M 31",
+      "NGC 224",
+      "Andromeda Galaxy"
+    ],
+    "category": "galaxy",
+    "subtype": "旋涡星系",
+    "ra": 10.68470833333,
+    "dec": 41.26875,
+    "fov": 3.5,
+    "summary": "银河系附近的大型旋涡星系，在黑暗天空中肉眼可见朦胧光斑。先缩小视野看完整盘面，再追踪暗尘埃带和外侧旋臂，附近还能找到伴星系M32与M110。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+224",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-m32",
+    "name": "M32",
+    "aliases": [
+      "M 32",
+      "NGC 221",
+      "梅西耶32"
+    ],
+    "category": "galaxy",
+    "subtype": "紧凑椭圆星系",
+    "ra": 10.67427,
+    "dec": 40.86517,
+    "fov": 0.22,
+    "summary": "仙女座星系的一座紧凑伴星系，中心恒星非常拥挤。它在宽视场里像一团小小的柔和亮斑，适合与巨大盘状的M31比较星系尺度和形状。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-32/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+221",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-m110",
+    "name": "M110",
+    "aliases": [
+      "M 110",
+      "NGC 205",
+      "梅西耶110"
+    ],
+    "category": "galaxy",
+    "subtype": "矮椭圆星系",
+    "ra": 10.09190514583,
+    "dec": 41.68541867226,
+    "fov": 0.65,
+    "summary": "仙女座星系的另一座伴星系，呈现较松散的椭圆轮廓，没有鲜明旋臂。虽然以古老恒星为主，中心仍有年轻蓝星和尘埃的证据，经历并非一片静止。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-110/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+205",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-m33",
+    "name": "三角座星系",
+    "aliases": [
+      "M33",
+      "M 33",
+      "NGC 598",
+      "Triangulum Galaxy"
+    ],
+    "category": "galaxy",
+    "subtype": "旋涡星系",
+    "ra": 23.46206906218,
+    "dec": 30.66017511198,
+    "fov": 1.4,
+    "summary": "本星系群中的大型旋涡星系，正面盘面铺展得宽而柔和。旋臂上散布着年轻恒星与发光星云，其中NGC 604是本星系群最壮观的恒星育婴室之一。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+598",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-m51",
+    "name": "涡状星系",
+    "aliases": [
+      "M51",
+      "M 51",
+      "NGC 5194",
+      "Whirlpool Galaxy",
+      "漩涡星系"
+    ],
+    "category": "galaxy",
+    "subtype": "旋涡星系 · 相互作用星系",
+    "ra": 202.469575,
+    "dec": 47.19525833333,
+    "fov": 0.35,
+    "summary": "近乎正面朝向我们的盘面展现两条鲜明旋臂，旋臂由恒星、气体和尘埃交织而成。旁边较小的NGC 5195与它发生引力相互作用，影响着恒星形成。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+5194",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-ngc5195",
+    "name": "NGC 5195",
+    "aliases": [
+      "NGC5195",
+      "M51b",
+      "M 51B"
+    ],
+    "category": "galaxy",
+    "subtype": "相互作用伴星系",
+    "ra": 202.49829166667,
+    "dec": 47.26612777778,
+    "fov": 0.18,
+    "summary": "涡状星系旁这团偏黄的光并不是一颗前景恒星，而是一整座伴星系。它与M51的近距离交会产生潮汐作用，是理解星系相互影响的经典例子。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+5195",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-m81",
+    "name": "M81",
+    "aliases": [
+      "M 81",
+      "NGC 3031",
+      "Bode’s Galaxy",
+      "Bode Galaxy",
+      "波德星系"
+    ],
+    "category": "galaxy",
+    "subtype": "旋涡星系",
+    "ra": 148.88821939854,
+    "dec": 69.06529514038,
+    "fov": 0.8,
+    "summary": "明亮的中央隆起被清晰旋臂环绕，臂上有年轻蓝星和弯曲尘埃带。缩小视野还能把附近的M82纳入画面，对照宁静盘面与剧烈恒星形成的不同面貌。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-81/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+3031",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-m82",
+    "name": "雪茄星系",
+    "aliases": [
+      "M82",
+      "M 82",
+      "NGC 3034",
+      "Cigar Galaxy"
+    ],
+    "category": "galaxy",
+    "subtype": "星暴星系",
+    "ra": 148.96845833333,
+    "dec": 69.67970277778,
+    "fov": 0.35,
+    "summary": "细长轮廓让它获得雪茄星系的称呼。与邻近M81的引力相互作用促进剧烈恒星形成，年轻恒星释放的能量又推动气体向星系盘面之外流出。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+3034",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-m87",
+    "name": "M87",
+    "aliases": [
+      "M 87",
+      "NGC 4486",
+      "Virgo A",
+      "室女A",
+      "室女座A"
+    ],
+    "category": "galaxy",
+    "subtype": "巨椭圆星系 · 活动星系核",
+    "ra": 187.70593076725,
+    "dec": 12.39112324608,
+    "fov": 0.3,
+    "summary": "室女座星系团中的巨椭圆星系，周围拥有庞大的球状星团群。中心超大质量黑洞驱动高速物质喷流；普通巡天里看到的是恒星汇成的平滑光晕。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+4486",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-m104",
+    "name": "草帽星系",
+    "aliases": [
+      "M104",
+      "M 104",
+      "NGC 4594",
+      "Sombrero Galaxy"
+    ],
+    "category": "galaxy",
+    "subtype": "近侧向星系 · 尘埃带",
+    "ra": 189.99763274592,
+    "dec": -11.62305449444,
+    "fov": 0.35,
+    "summary": "近乎侧向的盘面和膨大的明亮中心，组合出宽檐草帽般的外形。横穿中央的深色带是遮挡星光的尘埃，适合观察薄盘与中央隆起的立体关系。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-104/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+4594",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-m63",
+    "name": "向日葵星系",
+    "aliases": [
+      "M63",
+      "M 63",
+      "NGC 5055",
+      "Sunflower Galaxy"
+    ],
+    "category": "galaxy",
+    "subtype": "絮状旋涡星系",
+    "ra": 198.95530912247,
+    "dec": 42.02936891003,
+    "fov": 0.4,
+    "summary": "这座星系的旋臂呈现细碎、絮状的纹理，围绕较黄的中心分布。年轻恒星散布其间；与旋臂清晰连续的M51相比，可以看到旋涡结构并不只有一种样貌。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-63/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+5055",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-m64",
+    "name": "黑眼星系",
+    "aliases": [
+      "M64",
+      "M 64",
+      "NGC 4826",
+      "Black Eye Galaxy"
+    ],
+    "category": "galaxy",
+    "subtype": "旋涡星系 · 逆向旋转气体",
+    "ra": 194.18206666667,
+    "dec": 21.68265833333,
+    "fov": 0.35,
+    "summary": "一大片暗尘埃带遮住部分明亮中心，形成醒目的黑眼外观。观测还发现外层气体与内侧气体、恒星逆向旋转，可能保留了过去吞并小星系的痕迹。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-64/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+4826",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-m101",
+    "name": "风车星系",
+    "aliases": [
+      "M101",
+      "M 101",
+      "NGC 5457",
+      "Pinwheel Galaxy"
+    ],
+    "category": "galaxy",
+    "subtype": "正面旋涡星系",
+    "ra": 210.80242916667,
+    "dec": 54.34875,
+    "fov": 0.85,
+    "summary": "宽大的正面盘面展开多条旋臂，臂上点缀巨大的恒星形成区域。它的光铺在很大面积上，浏览时可先看整体，再放大寻找沿旋臂排列的亮结。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-101/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+5457",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-m83",
+    "name": "南风车星系",
+    "aliases": [
+      "M83",
+      "M 83",
+      "NGC 5236",
+      "Southern Pinwheel"
+    ],
+    "category": "galaxy",
+    "subtype": "旋涡星系 · 恒星形成区",
+    "ra": 204.25383,
+    "dec": -29.86576111111,
+    "fov": 0.5,
+    "summary": "南天这座明亮旋涡星系拥有大量年轻星团与超新星遗迹。暗尘埃带边缘正孕育新恒星，恒星爆炸又把元素送回星际空间，连接起新旧恒星的循环。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-83/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+5236",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-ngc1365",
+    "name": "NGC 1365",
+    "aliases": [
+      "NGC1365"
+    ],
+    "category": "galaxy",
+    "subtype": "棒旋星系",
+    "ra": 53.40190833333,
+    "dec": -36.14065833333,
+    "fov": 0.45,
+    "summary": "横穿中心的长棒连接两侧旋臂，尘埃细丝勾勒出弯曲结构。可见光中遮挡星光的暗带，在韦布中红外影像里会发亮，适合认识不同波段如何观察尘埃。",
+    "sourceUrl": "https://science.nasa.gov/asset/webb/webb-and-hubbles-views-of-spiral-galaxy-ngc-1365/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+1365",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "galaxy-ngc1300",
+    "name": "NGC 1300",
+    "aliases": [
+      "NGC1300"
+    ],
+    "category": "galaxy",
+    "subtype": "棒旋星系",
+    "ra": 49.92102592497,
+    "dec": -19.41116321262,
+    "fov": 0.35,
+    "summary": "它是棒旋星系的经典范例：旋臂从中央恒星棒的两端伸出，而非直接连到核心。高分辨率影像还揭示中心内嵌的小旋涡，像一座旋涡中套着另一座。",
+    "sourceUrl": "https://science.nasa.gov/asset/hubble/spiral-galaxy-ngc-1300/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+1300",
+    "positionNote": "采用SIMBAD目录参考位置（ICRS，历元J2000），并非照片中心；视场为浏览建议。"
+  },
+  {
+    "id": "star-sirius",
+    "name": "天狼星",
+    "aliases": [
+      "Sirius",
+      "大犬座α",
+      "Alpha Canis Majoris"
+    ],
+    "category": "star",
+    "subtype": "主序星与白矮星组成的双星",
+    "ra": 101.287155,
+    "dec": -16.716116,
+    "fov": 2,
+    "summary": "天狼星是地球夜空中看起来最亮的恒星，位于大犬座。耀眼的主星旁还有暗弱的白矮星天狼星B，展示了同一系统中截然不同的恒星生命阶段。",
+    "sourceUrl": "https://science.nasa.gov/image-article/apod-2000-june-11-sirius-the-brightest-star-in-the-night/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Sirius",
+    "positionNote": "ICRS，历元J2000。自行较大；未更新至当前历元，只用于静态巡天漫游定位。"
+  },
+  {
+    "id": "star-vega",
+    "name": "织女星",
+    "aliases": [
+      "织女一",
+      "Vega",
+      "天琴座α",
+      "Alpha Lyrae"
+    ],
+    "category": "star",
+    "subtype": "具有碎屑盘的A型恒星",
+    "ra": 279.234735,
+    "dec": 38.783689,
+    "fov": 2,
+    "summary": "织女星位于天琴座，距离地球约25光年。哈勃与韦布望远镜看见了环绕它的宽广尘埃碎屑盘；这片平滑的盘让熟悉的亮星成为研究行星系统的窗口。",
+    "sourceUrl": "https://science.nasa.gov/asset/hubble/hubble-and-webb-observations-of-vega-circumstellar-disk/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Vega",
+    "positionNote": "ICRS，历元J2000。未作自行更新；深度放大或比较不同时期影像时应重新计算恒星位置。"
+  },
+  {
+    "id": "star-polaris",
+    "name": "北极星",
+    "aliases": [
+      "勾陈一",
+      "Polaris",
+      "小熊座α",
+      "Alpha Ursae Minoris"
+    ],
+    "category": "star",
+    "subtype": "黄超巨星与经典造父变星",
+    "ra": 37.954561,
+    "dec": 89.264109,
+    "fov": 4,
+    "summary": "北极星非常靠近北天极，因此一夜之间只在天空中画出很小的圆圈，长期帮助人们辨认北方。它并非夜空最亮的星，北极星的身份也会随地轴进动而改变。",
+    "sourceUrl": "https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Polaris",
+    "positionNote": "ICRS，历元J2000。此为恒星星表位置，不是当前日期的北天极位置；未作自行更新。"
+  },
+  {
+    "id": "star-betelgeuse",
+    "name": "参宿四",
+    "aliases": [
+      "Betelgeuse",
+      "猎户座α",
+      "Alpha Orionis"
+    ],
+    "category": "star",
+    "subtype": "红超巨星",
+    "ra": 88.792939,
+    "dec": 7.407064,
+    "fov": 2,
+    "summary": "参宿四是猎户座肩部醒目的橙红色超巨星，正处在恒星演化的晚期。它在2019年前后喷出大量物质并明显变暗，让天文学家得以观察巨星复杂的表面与环境。",
+    "sourceUrl": "https://science.nasa.gov/universe/what-is-betelgeuse-inside-the-strange-volatile-star/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Betelgeuse",
+    "positionNote": "ICRS，历元J2000；用于静态漫游定位，未作自行与伴星轨道更新。"
+  },
+  {
+    "id": "star-rigel",
+    "name": "参宿七",
+    "aliases": [
+      "Rigel",
+      "猎户座β",
+      "Beta Orionis"
+    ],
+    "category": "star",
+    "subtype": "蓝超巨星",
+    "ra": 78.634467,
+    "dec": -8.201638,
+    "fov": 2,
+    "summary": "参宿七是标记猎户座脚部的明亮蓝超巨星。卡西尼曾观察它从土星大气薄雾后显现的过程，利用星光随高度改变的暗淡程度，探测土星高层大气的结构。",
+    "sourceUrl": "https://science.nasa.gov/resource/help-from-orion/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Rigel",
+    "positionNote": "ICRS，历元J2000；用于静态漫游定位，未作自行与多星轨道更新。"
+  },
+  {
+    "id": "star-alnitak",
+    "name": "参宿一",
+    "aliases": [
+      "Alnitak",
+      "猎户座ζ",
+      "Zeta Orionis"
+    ],
+    "category": "star",
+    "subtype": "含O型超巨星的多星系统",
+    "ra": 85.189694,
+    "dec": -1.942574,
+    "fov": 2.5,
+    "summary": "参宿一位于猎户座腰带三星的最东端，是附近星云群的醒目路标。以它为起点，可以在同一片天区寻找火焰星云、马头星云，以及明亮的反射星云NGC 2023。",
+    "sourceUrl": "https://www.jpl.nasa.gov/images/pia13448-a-flame-in-orions-belt/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Alnitak",
+    "positionNote": "ICRS，历元J2000；采用SIMBAD的参宿一系统星表位置，未计算各成员的当前轨道位置。"
+  },
+  {
+    "id": "star-deneb",
+    "name": "天津四",
+    "aliases": [
+      "Deneb",
+      "天鹅座α",
+      "Alpha Cygni"
+    ],
+    "category": "star",
+    "subtype": "蓝白色超巨星",
+    "ra": 310.35798,
+    "dec": 45.280339,
+    "fov": 4,
+    "summary": "天津四是天鹅座最亮的恒星，也是夏季大三角的一角。它是一颗本征光度极高的蓝白色超巨星；尽管精确距离仍有不确定性，它依然能从遥远处照亮地球夜空。",
+    "sourceUrl": "https://nightsky.jpl.nasa.gov/documents/215/NightSkyNotes_Aug2020_Deneb.pdf",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Deneb",
+    "positionNote": "ICRS，历元J2000；用于静态漫游定位，未作自行更新。"
+  },
+  {
+    "id": "star-arcturus",
+    "name": "大角",
+    "aliases": [
+      "大角星",
+      "Arcturus",
+      "牧夫座α",
+      "Alpha Bootis"
+    ],
+    "category": "star",
+    "subtype": "红巨星",
+    "ra": 213.9153,
+    "dec": 19.182409,
+    "fov": 2,
+    "summary": "大角是牧夫座中肉眼可见的红巨星，呈温暖的橙色。它展示了恒星在核心氢燃料消耗后膨胀的阶段，也让人联想到太阳遥远未来将经历的变化。",
+    "sourceUrl": "https://science.nasa.gov/universe/stars/types/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Arcturus",
+    "positionNote": "ICRS，历元J2000。自行很大；2000年至今可移动数十角秒，此位置不能当作当前精确星位。"
+  },
+  {
+    "id": "star-capella",
+    "name": "五车二",
+    "aliases": [
+      "Capella",
+      "御夫座α",
+      "Alpha Aurigae"
+    ],
+    "category": "star",
+    "subtype": "含巨星双星的多星系统",
+    "ra": 79.172328,
+    "dec": 45.997991,
+    "fov": 2,
+    "summary": "五车二的明亮星光主要来自两颗相互绕行的巨星。它的高温恒星日冕产生丰富的X射线，钱德拉望远镜长期观测它，既研究恒星活动，也校准精密光谱仪。",
+    "sourceUrl": "https://cxc.cfa.harvard.edu/newsletters/news_35/article6.html",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Capella",
+    "positionNote": "ICRS，历元J2000；未作自行和双星轨道更新，不用于解析两颗巨星的当前相对位置。"
+  },
+  {
+    "id": "star-procyon",
+    "name": "南河三",
+    "aliases": [
+      "Procyon",
+      "小犬座α",
+      "Alpha Canis Minoris"
+    ],
+    "category": "star",
+    "subtype": "F型恒星与白矮星组成的双星",
+    "ra": 114.825498,
+    "dec": 5.224988,
+    "fov": 2,
+    "summary": "南河三位于小犬座，肉眼看到的明亮星光旁还隐藏着白矮星南河三B。这个双星系统把较亮的F型恒星，与另一颗恒星演化后留下的致密核心放在了一起。",
+    "sourceUrl": "https://science.nasa.gov/universe/stars/types/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Procyon",
+    "positionNote": "ICRS，历元J2000。自行较大；未计算当前历元位置或白矮星伴星的轨道位置。"
+  },
+  {
+    "id": "star-altair",
+    "name": "河鼓二",
+    "aliases": [
+      "牛郎星",
+      "Altair",
+      "天鹰座α",
+      "Alpha Aquilae"
+    ],
+    "category": "star",
+    "subtype": "快速自转的A型主序星",
+    "ra": 297.695827,
+    "dec": 8.868321,
+    "fov": 3,
+    "summary": "河鼓二就是牛郎星，与织女星、天津四组成夏季大三角。它的自转非常迅速，赤道因此向外鼓起，整体呈扁球形；熟悉的传说亮星也有特别的物理面貌。",
+    "sourceUrl": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/summer-triangle-corner-altair/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Altair",
+    "positionNote": "ICRS，历元J2000。未作自行更新；不应把静态坐标当作当前高精度星位。"
+  },
+  {
+    "id": "star-aldebaran",
+    "name": "毕宿五",
+    "aliases": [
+      "Aldebaran",
+      "金牛座α",
+      "Alpha Tauri"
+    ],
+    "category": "star",
+    "subtype": "橙色巨星",
+    "ra": 68.980163,
+    "dec": 16.509302,
+    "fov": 6,
+    "summary": "毕宿五是金牛座中醒目的橙色亮星，看起来嵌在V字形的毕星团之中。实际上它距离地球更近，只是恰好位于相近方向，并不是毕星团真正的成员。",
+    "sourceUrl": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/spot-the-young-stars-of-the-hyades-and-pleiades/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Aldebaran",
+    "positionNote": "ICRS，历元J2000；用于静态巡天漫游定位，未作自行更新。"
+  },
+  {
+    "id": "star-antares",
+    "name": "心宿二",
+    "aliases": [
+      "Antares",
+      "天蝎座α",
+      "Alpha Scorpii"
+    ],
+    "category": "star",
+    "subtype": "红超巨星",
+    "ra": 247.351915,
+    "dec": -26.432003,
+    "fov": 4,
+    "summary": "心宿二是天蝎座最醒目的红超巨星，周围可见它抛出的物质形成的星云。附近方向还分布着球状星团M4；把它们放在同一视场，能比较前景亮星与遥远星团。",
+    "sourceUrl": "https://science.nasa.gov/image-article/apod-2012-april-17-antares-and-clouds/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Antares",
+    "positionNote": "ICRS，历元J2000；采用主亮星星表位置，未作自行与伴星轨道更新。"
+  },
+  {
+    "id": "star-regulus",
+    "name": "轩辕十四",
+    "aliases": [
+      "Regulus",
+      "狮子座α",
+      "Alpha Leonis"
+    ],
+    "category": "star",
+    "subtype": "蓝白色B型恒星",
+    "ra": 152.092962,
+    "dec": 11.967209,
+    "fov": 3,
+    "summary": "轩辕十四是狮子座的醒目亮星，位于著名镰刀形星群的一端。顺着这道反写问号，可以从它出发认识狮子座的轮廓，再继续寻找周围的双星与遥远星系。",
+    "sourceUrl": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/celestial-wonders-in-leo/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Regulus",
+    "positionNote": "ICRS，历元J2000。未作自行更新；用于漫游定位，不用于当前精密测量。"
+  },
+  {
+    "id": "star-spica",
+    "name": "角宿一",
+    "aliases": [
+      "Spica",
+      "室女座α",
+      "Alpha Virginis"
+    ],
+    "category": "star",
+    "subtype": "含紧密光谱双星的恒星系统",
+    "ra": 201.298247,
+    "dec": -11.161319,
+    "fov": 2,
+    "summary": "角宿一看起来是一颗亮星，核心却是一对约四天便绕行一周的紧密恒星。两星靠得如此近，彼此的引力会拉扯大气，使它们偏离球形，光谱才能揭示这层秘密。",
+    "sourceUrl": "https://www.cfa.harvard.edu/news/understanding-spica",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Spica",
+    "positionNote": "ICRS，历元J2000；此坐标用于未分辨系统的漫游定位，不表示各成员的当前轨道位置。"
+  },
+  {
+    "id": "star-fomalhaut",
+    "name": "北落师门",
+    "aliases": [
+      "Fomalhaut",
+      "南鱼座α",
+      "Alpha Piscis Austrini"
+    ],
+    "category": "star",
+    "subtype": "具有多重尘埃碎屑带的A型恒星",
+    "ra": 344.412693,
+    "dec": -29.622237,
+    "fov": 2,
+    "summary": "北落师门距离地球约25光年，周围环绕着由尘埃和小天体构成的碎屑带。韦布望远镜揭示了多层尘埃结构与间隙，为研究太阳系之外的小天体系统提供线索。",
+    "sourceUrl": "https://science.nasa.gov/missions/webb/webb-looks-for-fomalhauts-asteroid-belt-and-finds-much-more/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fomalhaut",
+    "positionNote": "ICRS，历元J2000。未作自行更新；精确叠加现代高分辨率影像时应更新历元。"
+  },
+  {
+    "id": "star-canopus",
+    "name": "老人星",
+    "aliases": [
+      "老人",
+      "Canopus",
+      "船底座α",
+      "Alpha Carinae"
+    ],
+    "category": "star",
+    "subtype": "A型亮巨星",
+    "ra": 95.987958,
+    "dec": -52.695661,
+    "fov": 2,
+    "summary": "老人星位于南天船底座，视星等约为负0.7等，在南方天空格外耀眼。星表将它列为A型亮巨星；它的高亮度让这颗位置偏南的恒星成为醒目的辨认目标。",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Canopus",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Canopus",
+    "positionNote": "ICRS，历元J2000；用于静态巡天漫游定位，未作自行更新。"
+  },
+  {
+    "id": "star-alpha-centauri",
+    "name": "南门二",
+    "aliases": [
+      "南门二A",
+      "半人马座α",
+      "Alpha Centauri",
+      "Rigil Kentaurus"
+    ],
+    "category": "star",
+    "subtype": "近邻多星系统",
+    "ra": 219.902058,
+    "dec": -60.833993,
+    "fov": 2,
+    "summary": "南门二所在的半人马座α系统是距离太阳最近的恒星系统。肉眼的一点亮光包含A、B两颗恒星；同属这个系统的比邻星则是一颗暗弱的红矮星。",
+    "sourceUrl": "https://science.nasa.gov/missions/hubble/hubbles-best-image-of-alpha-centauri-a-and-b/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Rigil%20Kentaurus",
+    "positionNote": "ICRS，历元J2000；坐标具体指向南门二A。自行很大，且有双星轨道运动，不能作为当前精确位置或系统质心。"
+  },
+  {
+    "id": "star-pollux",
+    "name": "北河三",
+    "aliases": [
+      "Pollux",
+      "双子座β",
+      "Beta Geminorum"
+    ],
+    "category": "star",
+    "subtype": "橙色巨星",
+    "ra": 116.328958,
+    "dec": 28.026199,
+    "fov": 6,
+    "summary": "北河三与北河二标记着双子座两位兄弟的头部，其中北河三更亮，距离地球约34光年。围绕它发现了巨行星信号，把熟悉的亮星连接到系外行星探索。",
+    "sourceUrl": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/gemini-constellation/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Pollux",
+    "positionNote": "ICRS，历元J2000。自行较大；此坐标供静态漫游使用，未更新至当前历元。"
+  },
+  {
+    "id": "star-castor",
+    "name": "北河二",
+    "aliases": [
+      "Castor",
+      "双子座α",
+      "Alpha Geminorum"
+    ],
+    "category": "star",
+    "subtype": "六星系统",
+    "ra": 113.649472,
+    "dec": 31.888282,
+    "fov": 6,
+    "summary": "北河二与北河三构成双子座最容易辨认的一对亮星，但两者并不相同。北河二距离地球约51光年，看似单独的光点实际包含六颗恒星，是复杂多星系统的代表。",
+    "sourceUrl": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/gemini-constellation/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Castor",
+    "positionNote": "ICRS，历元J2000；采用SIMBAD的北河二系统星表位置，未作自行与各成员轨道更新。"
+  }
+]

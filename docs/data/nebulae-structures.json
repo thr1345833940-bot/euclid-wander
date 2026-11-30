@@ -1,0 +1,640 @@
+[
+  {
+    "id": "nebula-ngc6543",
+    "name": "猫眼星云",
+    "aliases": [
+      "NGC 6543",
+      "NGC6543",
+      "Cat’s Eye Nebula",
+      "Cat Eye Nebula",
+      "Caldwell 6"
+    ],
+    "category": "nebula",
+    "subtype": "行星状星云",
+    "ra": 269.639183,
+    "dec": 66.632986,
+    "fov": 0.12,
+    "summary": "这是一颗步入晚年的恒星抛出外层物质后形成的行星状星云。明亮核心外还有层层气体壳和暗淡光晕，记录了恒星不同阶段的物质流失。",
+    "lookFor": "先看紧凑核心，再留意外围很淡的光晕；不同巡天的分辨率会明显影响细节。",
+    "sourceUrl": "https://science.nasa.gov/missions/hubble/two-observatories-one-cosmic-eye-hubble-and-euclid-view-cats-eye-nebula/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%206543",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-m78",
+    "name": "M78 反射星云",
+    "aliases": [
+      "Messier 78",
+      "M 78",
+      "NGC 2068",
+      "NGC2068"
+    ],
+    "category": "nebula",
+    "subtype": "反射星云 · 恒星形成区",
+    "ra": 86.690833,
+    "dec": 0.079167,
+    "fov": 0.4,
+    "summary": "M78 的尘埃反射附近恒星的光，在可见光照片中形成柔和亮云。周围还有遮挡星光的暗带；欧几里得的近红外观测可以深入探索这片恒星育婴室。",
+    "lookFor": "在可见光与红外图层之间切换，比较明亮云团和暗带中的细节。",
+    "sourceUrl": "https://www.esa.int/media/euclid-s-new-image-of-star-forming-region-messier-78-en-378152",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2078",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-ngc2064",
+    "name": "NGC 2064",
+    "aliases": [
+      "NGC2064"
+    ],
+    "category": "nebula",
+    "subtype": "反射星云",
+    "ra": 86.65,
+    "dec": 0.056667,
+    "fov": 0.12,
+    "summary": "这片反射星云位于 M78 附近：发亮的尘埃散射恒星的光。它与周围更显眼的亮云和暗带相邻，适合放大后比较同一片星野里明暗结构的变化。",
+    "lookFor": "先定位 M78，再向西南侧的小片云光移动；它没有明亮恒星那样锐利的轮廓。",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%202064",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%202064",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-ngc2067",
+    "name": "NGC 2067",
+    "aliases": [
+      "NGC2067"
+    ],
+    "category": "nebula",
+    "subtype": "反射星云",
+    "ra": 86.65,
+    "dec": 0.116667,
+    "fov": 0.15,
+    "summary": "NGC 2067 是 M78 西北侧的反射星云。在这里看到的弥散光来自尘埃对星光的散射，浏览时可以把它与相邻暗带、M78 的明亮区域一起观察。",
+    "lookFor": "把 M78 与这片反射星云同时放进视野，寻找两者之间的暗带。",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%202067",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%202067",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-ngc2071",
+    "name": "NGC 2071",
+    "aliases": [
+      "NGC2071"
+    ],
+    "category": "nebula",
+    "subtype": "反射星云 · 恒星形成区",
+    "ra": 86.791,
+    "dec": 0.3,
+    "fov": 0.2,
+    "summary": "NGC 2071 是 M78 北侧另一片明亮星云，也是欧几里得 M78 广角照片中的显眼邻居。将两处并排观察，可以比较亮云与周围星际尘埃交织的不同形态。",
+    "lookFor": "缩小到约一度视野，把 M78 和 NGC 2071 一起观看。",
+    "sourceUrl": "https://www.esa.int/media/euclid-s-new-image-of-star-forming-region-messier-78-en-378152",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%202071",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-b33",
+    "name": "马头星云",
+    "aliases": [
+      "Barnard 33",
+      "Barnard33",
+      "B33",
+      "B 33",
+      "Horsehead Nebula"
+    ],
+    "category": "nebula",
+    "subtype": "暗星云",
+    "ra": 85.245833,
+    "dec": -2.458333,
+    "fov": 0.25,
+    "summary": "马头的暗色轮廓来自浓密尘埃遮住背景亮光。它位于猎户座的恒星形成区域，附近恒星的辐射既照亮周围气体，也持续改变暗云边缘的形状。",
+    "lookFor": "寻找马头般的暗色凸起；它并非天空中完全没有物质的空洞。",
+    "sourceUrl": "https://www.esa.int/media/euclid-s-view-of-the-horsehead-nebula-en-378059",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NAME%20Horsehead%20Nebula",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-ic434",
+    "name": "IC 434 发射星云",
+    "aliases": [
+      "IC434"
+    ],
+    "category": "nebula",
+    "subtype": "电离氢区 · 发射星云",
+    "ra": 85.25,
+    "dec": -2.5,
+    "fov": 0.8,
+    "summary": "IC 434 是马头星云背后的发光气体区域，受到参宿增一附近强烈紫外辐射的电离。把亮气体与前景暗云一起看，更容易理解马头剪影为什么如此鲜明。",
+    "lookFor": "在可见光照片中沿明暗交界浏览，比较发光气体和遮光尘埃。",
+    "sourceUrl": "https://www.eso.org/public/news/eso0202/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=IC%20434",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-ngc2023",
+    "name": "NGC 2023",
+    "aliases": [
+      "NGC2023"
+    ],
+    "category": "nebula",
+    "subtype": "反射星云",
+    "ra": 85.407884,
+    "dec": -2.264511,
+    "fov": 0.25,
+    "summary": "NGC 2023 是马头星云附近的反射星云，环绕恒星 HD 37903。这里也有年轻恒星活动的迹象，适合和一旁的暗星云、发射星云比较三种不同的发光或遮光方式。",
+    "lookFor": "在可见光图层里寻找恒星周围柔和的反射光，与 IC 434 的弥散气体作比较。",
+    "sourceUrl": "https://www.eso.org/public/news/eso0202/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%202023",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-ngc2024",
+    "name": "火焰星云",
+    "aliases": [
+      "NGC 2024",
+      "NGC2024",
+      "Flame Nebula"
+    ],
+    "category": "nebula",
+    "subtype": "发射星云 · 恒星形成区",
+    "ra": 85.429167,
+    "dec": -1.841667,
+    "fov": 0.55,
+    "summary": "火焰星云位于猎户座，亮气体中穿插的暗尘埃带让它呈现火焰般的外观。它与马头星云和 NGC 2023 同处猎户座的巨大气体云环境，是恒星诞生的区域。",
+    "lookFor": "沿着把亮云分开的暗带观察；切到红外图层时，尘埃遮挡下的星点可能更突出。",
+    "sourceUrl": "https://www.eso.org/public/images/eso2201c/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%202024",
+    "positionNote": "采用 SIMBAD 的 NGC 2024 星团目录位置作为火焰星云的导航代表点；不表示星云中心或边界。"
+  },
+  {
+    "id": "nebula-m42",
+    "name": "猎户座大星云",
+    "aliases": [
+      "M42",
+      "M 42",
+      "Messier 42",
+      "NGC 1976",
+      "Orion Nebula"
+    ],
+    "category": "nebula",
+    "subtype": "电离氢区 · 恒星形成区",
+    "ra": 83.8201,
+    "dec": -5.3876,
+    "fov": 1.2,
+    "summary": "这片著名的恒星育婴室容纳了大量年轻恒星。中心的梯形星团释放强烈紫外辐射，照亮气体并雕刻周围云层；密集尘埃中还藏有正在形成的恒星和行星盘。",
+    "lookFor": "从最亮的核心向外浏览弧状云气，再与邻近的 M43 比较。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2042",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-m43",
+    "name": "M43 星云",
+    "aliases": [
+      "M43",
+      "M 43",
+      "Messier 43",
+      "NGC 1982",
+      "De Mairan’s Nebula"
+    ],
+    "category": "nebula",
+    "subtype": "电离氢区 · 发射星云",
+    "ra": 83.879167,
+    "dec": -5.27,
+    "fov": 0.25,
+    "summary": "M43 与猎户座大星云相邻，中间隔着一条暗尘埃带。这里主要由一颗大质量恒星照亮并塑造云气，因而很适合与由多颗亮星影响的 M42 放在一起比较。",
+    "lookFor": "寻找 M42 北侧较小的亮云和中间的暗带；两片星云属于同一更大的分子云环境。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-43/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2043",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-m1",
+    "name": "蟹状星云",
+    "aliases": [
+      "M1",
+      "M 1",
+      "Messier 1",
+      "NGC 1952",
+      "Crab Nebula"
+    ],
+    "category": "nebula",
+    "subtype": "超新星遗迹",
+    "ra": 83.6324,
+    "dec": 22.0174,
+    "fov": 0.2,
+    "summary": "蟹状星云是公元 1054 年超新星爆发留下的遗迹，中国古代天文学家曾记录那颗客星。内部有高速自转的中子星，周围丝状物质与高能辐射展现恒星爆发后的演化。",
+    "lookFor": "先看外层纤维状结构；中心脉冲星及高速变化需要专门高分辨率观测，普通巡天未必能分辨。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%201",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-m57",
+    "name": "环状星云",
+    "aliases": [
+      "M57",
+      "M 57",
+      "Messier 57",
+      "NGC 6720",
+      "Ring Nebula"
+    ],
+    "category": "nebula",
+    "subtype": "行星状星云",
+    "ra": 283.396237,
+    "dec": 33.029134,
+    "fov": 0.08,
+    "summary": "这颗恒星走到生命晚期后，抛出的气体形成明亮圆环。哈勃观测显示它的立体结构比平面圆环复杂得多，环边还有密集气体结，像车轮辐条一样向内延伸。",
+    "lookFor": "放大寻找小而紧凑的环；照片上的圆环是立体气体结构在天空中的投影。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2057",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-m27",
+    "name": "哑铃星云",
+    "aliases": [
+      "M27",
+      "M 27",
+      "Messier 27",
+      "NGC 6853",
+      "Dumbbell Nebula"
+    ],
+    "category": "nebula",
+    "subtype": "行星状星云",
+    "ra": 299.901513,
+    "dec": 22.721198,
+    "fov": 0.3,
+    "summary": "哑铃星云因两个明亮叶瓣而得名，是垂老恒星抛出外层气体形成的行星状星云。内部还散布着浓密的气体和尘埃结，记录气体膨胀与恒星风相互作用的过程。",
+    "lookFor": "比较两个亮叶瓣与更淡的外围云气，留意不同巡天能显示多大范围。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-27/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2027",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-ngc7293",
+    "name": "螺旋星云",
+    "aliases": [
+      "NGC 7293",
+      "NGC7293",
+      "Helix Nebula",
+      "Caldwell 63"
+    ],
+    "category": "nebula",
+    "subtype": "行星状星云",
+    "ra": 337.410606,
+    "dec": -20.837152,
+    "fov": 0.7,
+    "summary": "螺旋星云是较近的行星状星云之一，发亮气体包围着演化晚期的恒星。它看起来像圆环，但研究表明包含倾斜的气体结构，内部还拥有许多带尾巴的致密气体结。",
+    "lookFor": "先看整体环状外观；彗星般的小气体结需要高分辨率影像才能清楚辨认。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-63/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%207293",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-ngc3372",
+    "name": "船底座星云",
+    "aliases": [
+      "NGC 3372",
+      "NGC3372",
+      "Carina Nebula",
+      "Caldwell 92"
+    ],
+    "category": "nebula",
+    "subtype": "电离氢区 · 恒星形成区",
+    "ra": 161.259292,
+    "dec": -59.699944,
+    "fov": 3,
+    "summary": "船底座星云是一大片活跃的恒星诞生区域，容纳多颗炽热大质量恒星。强烈紫外辐射和恒星风雕刻气体、尘埃，形成亮边云柱、暗色云团和复杂的空腔。",
+    "lookFor": "用宽视野观看整体明暗结构，再沿亮边云柱逐渐放大。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-92/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%203372",
+    "positionNote": "SIMBAD 的 ICRS 目录代表位置；星云有延展范围，标记不表示精确边界。"
+  },
+  {
+    "id": "nebula-m8",
+    "name": "礁湖星云",
+    "aliases": [
+      "M8",
+      "M 8",
+      "Messier 8",
+      "NGC 6523",
+      "Lagoon Nebula"
+    ],
+    "category": "nebula",
+    "subtype": "发射星云 · 恒星形成区",
+    "ra": 270.904167,
+    "dec": -24.386667,
+    "fov": 1.5,
+    "summary": "礁湖星云中的年轻恒星发出紫外辐射，使周围气体电离并发光。明亮气体、暗尘埃带和正在形成的恒星并存，可以从大范围云气一路浏览到密集的恒星诞生环境。",
+    "lookFor": "观察亮云被暗尘埃分隔的形态，注意同一片天空中的星云与星团并不等同。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-8/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%208",
+    "positionNote": "采用 SIMBAD 的 M8 星团与星云复合区域目录代表位置；不是气体云的精确中心或边界。"
+  },
+  {
+    "id": "nebula-m20",
+    "name": "三叶星云",
+    "aliases": [
+      "M20",
+      "M 20",
+      "Messier 20",
+      "NGC 6514",
+      "Trifid Nebula"
+    ],
+    "category": "nebula",
+    "subtype": "发射与反射星云 · 恒星形成区",
+    "ra": 270.675,
+    "dec": -22.971667,
+    "fov": 0.65,
+    "summary": "三叶星云的暗尘埃带把明亮区域分成几部分，名字由此而来。可见光影像中能同时看到发射与反射星云的不同色彩，是理解气体发光和尘埃散射星光的好地方。",
+    "lookFor": "寻找划分亮云的暗带；不同波段和配色会改变照片上的颜色。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-20/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2020",
+    "positionNote": "采用 SIMBAD 的 M20 星团与星云复合区域目录代表位置；不表示星云的精确中心或边界。"
+  },
+  {
+    "id": "structure-perseus",
+    "name": "英仙座星系团",
+    "aliases": [
+      "Abell 426",
+      "A426",
+      "ACO 426",
+      "Perseus Cluster"
+    ],
+    "category": "structure",
+    "subtype": "星系团",
+    "ra": 49.9482,
+    "dec": 41.515,
+    "fov": 1.8,
+    "summary": "英仙座星系团聚集大量星系，并浸在炽热气体之中。欧几里得的广角影像同时呈现星系团成员和更遥远的背景星系，研究其分布有助于探索暗物质。",
+    "lookFor": "把视野放宽，寻找多座轮廓柔和的星系，而非把它当成单个星点。",
+    "sourceUrl": "https://www.esa.int/media/euclid-s-view-of-the-perseus-cluster-of-galaxies-en-378044",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=A%20426",
+    "positionNote": "SIMBAD 的 Abell 426 目录中心；星系团跨越一片天空，不表示所有成员都在标记处。"
+  },
+  {
+    "id": "structure-abell2390",
+    "name": "Abell 2390 星系团",
+    "aliases": [
+      "A2390",
+      "ACO 2390"
+    ],
+    "category": "structure",
+    "subtype": "星系团 · 引力透镜",
+    "ra": 328.406,
+    "dec": 17.6961,
+    "fov": 0.9,
+    "summary": "这个星系团的引力会偏折后方星系发来的光，制造弯曲光弧，有时还产生同一天体的多个像。天文学家用这些引力透镜现象研究星系团内部的质量与暗物质分布。",
+    "lookFor": "放大中心寻找细长光弧；较低分辨率图层可能只能看见拥挤的星系。",
+    "sourceUrl": "https://www.esa.int/media/euclid-s-new-image-of-galaxy-cluster-abell-2390-en-378140",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=A%202390",
+    "positionNote": "SIMBAD 的 Abell 2390 目录中心；标签代表延展星系团，不是光弧或某一颗星系的位置。"
+  },
+  {
+    "id": "structure-ngc6397",
+    "name": "NGC 6397 球状星团",
+    "aliases": [
+      "NGC6397",
+      "Caldwell 86"
+    ],
+    "category": "structure",
+    "subtype": "球状星团",
+    "ra": 265.175375,
+    "dec": -53.674333,
+    "fov": 0.7,
+    "summary": "NGC 6397 是较近的球状星团，明亮中心由密集恒星组成，外围延伸着更暗的成员。欧几里得的大视野能把中心和外缘放在一起，帮助研究它与银河系的相互作用。",
+    "lookFor": "从密集中心向外围移动，观察星点密度怎样逐渐下降。",
+    "sourceUrl": "https://euclid.caltech.edu/image/euclid20231107d-euclid-s-view-of-globular-cluster-ngc-6397",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%206397",
+    "positionNote": "SIMBAD 的星团目录中心位置；星团有延展范围，标记不是单颗恒星，也不表示精确边界。"
+  },
+  {
+    "id": "structure-pleiades",
+    "name": "昴星团",
+    "aliases": [
+      "M45",
+      "M 45",
+      "Messier 45",
+      "Pleiades",
+      "Seven Sisters",
+      "Melotte 22"
+    ],
+    "category": "structure",
+    "subtype": "疏散星团",
+    "ra": 56.600833,
+    "dec": 24.113889,
+    "fov": 3.5,
+    "summary": "昴星团是一群明亮年轻恒星组成的疏散星团，肉眼就能辨认其中几颗亮星。广角影像能展示成员分布；深曝光照片中，部分恒星周围还能看到尘埃散射的光。",
+    "lookFor": "先保持宽视野看星团形状，再放大恒星周围柔和的反射光。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2045",
+    "positionNote": "SIMBAD 的星团目录中心位置；星团有延展范围，标记不是单颗恒星，也不表示精确边界。"
+  },
+  {
+    "id": "structure-hyades",
+    "name": "毕星团",
+    "aliases": [
+      "Hyades",
+      "Melotte 25",
+      "Mel 25"
+    ],
+    "category": "structure",
+    "subtype": "疏散星团",
+    "ra": 67.447083,
+    "dec": 16.948056,
+    "fov": 8,
+    "summary": "毕星团在金牛座形成醒目的 V 形星群，是距离较近的疏散星团。看起来位于其中的橙红色毕宿五其实是前景恒星，并不是星团成员，这是一处很好的视线巧合示例。",
+    "lookFor": "用宽视野看 V 形星群，记住画面上靠近不一定意味着空间中属于同一群。",
+    "sourceUrl": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/spot-the-young-stars-of-the-hyades-and-pleiades/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Melotte%2025",
+    "positionNote": "SIMBAD 的星团目录中心位置；星团有延展范围，标记不是单颗恒星，也不表示精确边界。"
+  },
+  {
+    "id": "structure-m13",
+    "name": "武仙座球状星团",
+    "aliases": [
+      "M13",
+      "M 13",
+      "Messier 13",
+      "NGC 6205",
+      "Hercules Cluster"
+    ],
+    "category": "structure",
+    "subtype": "球状星团",
+    "ra": 250.423475,
+    "dec": 36.461319,
+    "fov": 0.6,
+    "summary": "M13 是北天著名的球状星团，拥有大量密集恒星。中心拥挤环境会发生恒星相互作用，其中一些蓝离散星看起来比邻近成员年轻，为研究星团演化提供线索。",
+    "lookFor": "先看整体亮核，再逐渐放大到能分辨星点的尺度。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-13/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2013",
+    "positionNote": "SIMBAD 的星团目录中心位置；星团有延展范围，标记不是单颗恒星，也不表示精确边界。"
+  },
+  {
+    "id": "structure-m22",
+    "name": "M22 球状星团",
+    "aliases": [
+      "M22",
+      "M 22",
+      "Messier 22",
+      "NGC 6656"
+    ],
+    "category": "structure",
+    "subtype": "球状星团",
+    "ra": 279.09975,
+    "dec": -23.90475,
+    "fov": 0.75,
+    "summary": "M22 位于人马座，是较近、较明亮的球状星团之一。它拥有古老而密集的恒星群体，前景气体与尘埃又会削弱传来的星光，让观察者看到带有遮挡影响的星团。",
+    "lookFor": "比较密集中心和较松散的外缘；附近银河星野也有许多前景恒星。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-22/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2022",
+    "positionNote": "SIMBAD 的星团目录中心位置；星团有延展范围，标记不是单颗恒星，也不表示精确边界。"
+  },
+  {
+    "id": "structure-m10",
+    "name": "M10 球状星团",
+    "aliases": [
+      "M10",
+      "M 10",
+      "Messier 10",
+      "NGC 6254"
+    ],
+    "category": "structure",
+    "subtype": "球状星团",
+    "ra": 254.287708,
+    "dec": -4.100306,
+    "fov": 0.65,
+    "summary": "M10 位于蛇夫座，是一个由大量恒星聚集成球状的古老星团。它拥有引人关注的蓝离散星，这些看起来较年轻的成员可能由恒星碰撞或其他相互作用形成。",
+    "lookFor": "从整个星团逐步放大，比较球状星团与疏散星团的疏密差异。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-10/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2010",
+    "positionNote": "SIMBAD 的星团目录中心位置；星团有延展范围，标记不是单颗恒星，也不表示精确边界。"
+  },
+  {
+    "id": "structure-ngc6752",
+    "name": "NGC 6752 球状星团",
+    "aliases": [
+      "NGC6752",
+      "Caldwell 93"
+    ],
+    "category": "structure",
+    "subtype": "球状星团",
+    "ra": 287.717125,
+    "dec": -59.984556,
+    "fov": 0.65,
+    "summary": "NGC 6752 位于孔雀座，是由引力束缚的大量恒星组成的球状星团。哈勃在研究它时，还意外发现了藏在星团成员背景中的矮星系 Bedin 1，展示视线上的多层宇宙。",
+    "lookFor": "先看密集的前景星团；遥远矮星系需要专门深曝光影像，普通巡天中未必可见。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-93/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%206752",
+    "positionNote": "SIMBAD 的星团目录中心位置；星团有延展范围，标记不是单颗恒星，也不表示精确边界。"
+  },
+  {
+    "id": "structure-fornax",
+    "name": "天炉座星系团",
+    "aliases": [
+      "Fornax Cluster",
+      "Abell S373",
+      "ACO S 373"
+    ],
+    "category": "structure",
+    "subtype": "星系团",
+    "ra": 54.6225,
+    "dec": -35.4522,
+    "fov": 4,
+    "summary": "天炉座星系团是近邻宇宙中一片显著的星系聚集区。中心区域有巨大的椭圆星系 NGC 1399，也能看到旋涡星系等不同成员，适合用宽视野比较星系的形状与环境。",
+    "lookFor": "缩小看星系聚集，再寻找 NGC 1399 附近的椭圆星系和更远处的旋涡成员。",
+    "sourceUrl": "https://www.eso.org/public/news/eso1612/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fornax%20Cluster",
+    "positionNote": "SIMBAD 的天炉座星系团目录中心；群体延展范围较大，不构造精确边界。"
+  },
+  {
+    "id": "structure-virgo",
+    "name": "室女座星系团",
+    "aliases": [
+      "Virgo Cluster"
+    ],
+    "category": "structure",
+    "subtype": "星系团",
+    "ra": 187.6991,
+    "dec": 12.3852,
+    "fov": 9,
+    "summary": "室女座星系团包含大量大小与形态不同的星系，是较近的大型星系团。它在天空中占据广阔区域，浏览时既可以寻找明亮成员，也能在它们之间不断发现更暗的小星系。",
+    "lookFor": "使用宽视野观察聚集趋势，再切到星系标注逐个辨认成员。",
+    "sourceUrl": "https://science.nasa.gov/missions/hubble/hubble-catches-a-transformation-in-the-virgo-constellation/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Virgo%20Cluster",
+    "positionNote": "SIMBAD 的室女座星系团目录代表中心；结构有子群且跨越广阔天区，标签不表示唯一物理中心。"
+  },
+  {
+    "id": "structure-coma",
+    "name": "后发座星系团",
+    "aliases": [
+      "Coma Cluster",
+      "Abell 1656",
+      "ACO 1656"
+    ],
+    "category": "structure",
+    "subtype": "星系团",
+    "ra": 194.93502,
+    "dec": 27.91246,
+    "fov": 3,
+    "summary": "后发座星系团是一片由大量星系构成的聚集区，也是研究宇宙距离尺度的重要对象。把视野放宽能看到许多弥散星系，放大后则能比较它们的亮核、轮廓和不同形态。",
+    "lookFor": "观察多座柔和星系在同一视野中的分布，与球状星团密集的单颗恒星作比较。",
+    "sourceUrl": "https://science.nasa.gov/missions/hubble/galaxy-ngc-4881-and-the-coma-cluster/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Coma%20Cluster",
+    "positionNote": "SIMBAD 的 Abell 1656 目录中心；代表后发座星系团而非某颗成员星系，不表示精确边界。"
+  },
+  {
+    "id": "structure-dorado",
+    "name": "剑鱼座星系群",
+    "aliases": [
+      "Dorado Group",
+      "NGC 1566 Group"
+    ],
+    "category": "structure",
+    "subtype": "星系群",
+    "ra": 65.0025,
+    "dec": -54.938056,
+    "fov": 3.5,
+    "summary": "剑鱼座星系群包含仍在相互作用和演化中的多座星系。欧几里得拍到潮汐结构等痕迹，帮助研究星系如何相互影响、合并，以及更暗的矮星系怎样分布在它们周围。",
+    "lookFor": "用宽视野观察多座星系之间的关系；暗淡潮汐结构需要足够深的影像。",
+    "sourceUrl": "https://euclid.caltech.edu/image/euclid20240523b-dorado-group-of-galaxies",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Dorado%20Group",
+    "positionNote": "SIMBAD 将 Dorado Group 关联到 NGC 1566 Group，采用该目录代表位置；群体并非点天体，也非 ERO 画面中心。"
+  },
+  {
+    "id": "structure-orion-cloud",
+    "name": "猎户座分子云复合体",
+    "aliases": [
+      "Orion Molecular Cloud Complex",
+      "Orion Molecular Cloud"
+    ],
+    "category": "structure",
+    "subtype": "分子云复合体 · 大范围恒星形成区",
+    "ra": 89,
+    "dec": -1.8,
+    "fov": 15,
+    "summary": "猎户座的多片亮星云和暗云属于更大的分子云环境。猎户座大星云、M43、马头与火焰星云都在这片恒星育婴室中，宽视野能把原本分散的景观联系起来。",
+    "lookFor": "缩小视野，把几个熟悉的星云标记一起观看；暗云未必会在每个波段显现。",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-43/",
+    "coordinateSourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NAME%20Orion%20Molecular%20Cloud",
+    "positionNote": "SIMBAD 的分子云复合体粗略代表位置；这是跨越广阔天区的三维云系，坐标不代表严格中心，15 度仅为导航视场。"
+  },
+  {
+    "id": "structure-pillars",
+    "name": "创生之柱",
+    "aliases": [
+      "Pillars of Creation",
+      "鹰状星云内的创生之柱"
+    ],
+    "category": "structure",
+    "subtype": "星云内部结构 · 气体尘埃柱",
+    "ra": 274.70070833333335,
+    "dec": -13.807230555555556,
+    "fov": 0.12,
+    "summary": "创生之柱是鹰状星云内部一小片高耸的气体与尘埃结构，柱内正在诞生恒星。附近年轻大质量恒星的强烈辐射和恒星风既雕刻柱体，也逐渐侵蚀它们的表面。",
+    "lookFor": "放大到很小视野，并选择覆盖这里的高分辨率影像；全天巡天可能只能看到它所在的星云背景。",
+    "sourceUrl": "https://science.nasa.gov/3d-resources/pillars-of-creation/",
+    "coordinateSourceUrl": "https://science.nasa.gov/asset/webb/pillars-of-creation-miri-image/",
+    "positionNote": "采用 NASA 创生之柱 MIRI 影像资料页给出的代表位置（18h18m48.17s，−13°48′26.03″）；不是某一柱尖的精确位置，也不代表鹰状星云整体中心。"
+  }
+]

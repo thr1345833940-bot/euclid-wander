@@ -1,0 +1,377 @@
+/* Sky names share the image's celestial projection, independently of the base survey. */
+#sky {
+  z-index: 0;
+}
+.map-vignette {
+  z-index: 1;
+}
+.annotation-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+}
+.map-topline {
+  z-index: 10;
+  justify-content: flex-start;
+  gap: 17px;
+}
+.map-topline #share-button {
+  margin-left: auto;
+}
+.object-card,
+.reopen-card,
+.map-tools,
+.layer-panel,
+.save-button {
+  z-index: 8;
+}
+.map-footer {
+  z-index: 9;
+}
+.object-card {
+  max-height: calc(100% - 160px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #4c6355 transparent;
+}
+.view-hint {
+  z-index: 4;
+}
+.filter-row {
+  flex-wrap: wrap;
+  row-gap: 5px;
+}
+.filter {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.annotations-toggle {
+  border-color: #a7c58b55;
+  color: #d8e7c7;
+  background: #23302ac9;
+}
+.annotations-toggle svg {
+  color: #c6dba9;
+}
+.annotations-panel {
+  position: absolute;
+  left: 80px;
+  top: 68px;
+  width: 248px;
+  padding: 15px 16px 13px;
+  z-index: 15;
+  border: 1px solid #6c8d7355;
+  border-radius: 9px;
+  background: #162125ef;
+  backdrop-filter: blur(17px);
+  box-shadow: 0 10px 35px #0003;
+}
+.annotations-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 9px;
+}
+.annotations-heading h2 {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.6px;
+}
+.annotations-close {
+  font-size: 19px;
+  padding: 0 3px;
+  color: #a8b9ae;
+}
+.annotations-intro {
+  font-size: 9px;
+  color: #8fa69b;
+  line-height: 1.8;
+  margin: 7px 0 12px;
+}
+.annotation-layer-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 34px;
+  cursor: pointer;
+  font-size: 11px;
+  border-bottom: 1px solid #a9c5b00a;
+}
+.annotation-layer-row input,
+.annotation-text-toggle input,
+.annotation-live-toggle input {
+  width: 13px;
+  height: 13px;
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.annotation-layer-symbol {
+  color: var(--category-color);
+  font-size: 16px;
+  width: 15px;
+  text-align: center;
+}
+.annotation-count {
+  margin-left: auto;
+  font-size: 9px;
+  color: #8ba092;
+  font-variant-numeric: tabular-nums;
+}
+.annotation-text-toggle,
+.annotation-live-toggle {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  line-height: 1.8;
+  font-size: 10px;
+  color: #bdcabe;
+}
+.annotation-text-toggle {
+  padding: 12px 0 10px;
+}
+.annotation-live-toggle {
+  padding-top: 11px;
+  border-top: 1px solid #bfd0bb17;
+  color: #d9e4d0;
+}
+.annotation-status {
+  font-size: 9px;
+  line-height: 1.8;
+  color: #a3b49d;
+  margin: 8px 0 0;
+}
+.annotation-visible-note {
+  font-size: 8px;
+  line-height: 1.7;
+  color: #7f9890;
+  margin: 6px 0 0;
+  border-top: 1px solid #bfd0bb12;
+  padding-top: 8px;
+}
+.sky-annotation {
+  pointer-events: auto;
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  transform: translate(-10px, -10px);
+  color: var(--category-color);
+  background: transparent;
+  cursor: pointer;
+  z-index: 1;
+}
+.annotation-dot {
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: 6px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 2px #06111566,
+    0 0 10px #0008;
+}
+.annotation-galaxy .annotation-dot {
+  border-radius: 1px;
+  transform: rotate(45deg);
+}
+.annotation-star .annotation-dot {
+  border: 0;
+  box-shadow: none;
+}
+.annotation-star .annotation-dot:after {
+  content: '✦';
+  font-size: 17px;
+  position: absolute;
+  left: 2px;
+  top: -1px;
+  text-shadow: 0 1px 4px #000;
+}
+.annotation-structure .annotation-dot {
+  border-radius: 1px;
+  border-style: dashed;
+  width: 10px;
+  height: 10px;
+  margin: 5px;
+}
+.annotation-name {
+  position: absolute;
+  top: 0;
+  left: 21px;
+  line-height: 20px;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  text-shadow:
+    0 1px 3px #000,
+    0 0 5px #000,
+    1px 0 4px #000,
+    -1px 0 4px #000;
+  pointer-events: auto;
+}
+.label-left .annotation-name {
+  left: auto;
+  right: 21px;
+}
+.sky-annotation:hover,
+.sky-annotation:focus-visible,
+.sky-annotation.is-selected {
+  z-index: 3;
+}
+.sky-annotation:hover .annotation-dot,
+.sky-annotation:focus-visible .annotation-dot,
+.sky-annotation.is-selected .annotation-dot {
+  box-shadow:
+    0 0 0 4px #cadbbe22,
+    0 0 15px currentColor;
+  background: #d4e5ce33;
+}
+.sky-annotation:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 50%;
+}
+.sky-annotation:hover .annotation-name {
+  filter: brightness(1.2);
+}
+.annotation-tooltip {
+  position: absolute;
+  z-index: 25;
+  width: 265px;
+  max-width: calc(100% - 24px);
+  pointer-events: none;
+  padding: 15px 17px;
+  background: #142024f5;
+  border: 1px solid #8eae8c77;
+  border-radius: 8px;
+  box-shadow: 0 8px 35px #0008;
+  backdrop-filter: blur(15px);
+}
+.tooltip-category {
+  font-size: 9px;
+  letter-spacing: 0.7px;
+}
+.annotation-tooltip h3 {
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 8px 0 0;
+}
+.annotation-tooltip p {
+  font-size: 11px;
+  line-height: 1.9;
+  color: #c4cfc4;
+  margin: 9px 0;
+}
+.annotation-tooltip .tooltip-subtype {
+  font-size: 9px;
+  color: #92a99e;
+  margin: 3px 0 10px;
+}
+.annotation-tooltip small {
+  display: block;
+  font-size: 8px;
+  line-height: 1.8;
+  color: #8aa193;
+  font-variant-numeric: tabular-nums;
+}
+.annotation-tooltip .tooltip-position {
+  color: #b4b99d;
+  font-size: 9px;
+  border-left: 1px solid #9eb58677;
+  padding-left: 8px;
+}
+.annotation-tooltip .tooltip-hint {
+  color: #d4e5b9;
+  font-size: 9px;
+  margin-top: 8px;
+}
+.object-provenance {
+  font-size: 8px;
+  color: #7f9a8d;
+  line-height: 1.7;
+  margin: 13px 0 4px;
+}
+.coordinate-source {
+  font-size: 9px;
+  color: #b9ce9d;
+  display: inline-block;
+  margin-top: 2px;
+}
+.immersive .annotations-panel {
+  display: none !important;
+}
+@media (max-width: 1100px) {
+  .live-label {
+    display: none;
+  }
+  .annotations-panel {
+    left: 75px;
+    width: 234px;
+  }
+  .annotations-toggle {
+    margin-left: 48px;
+  }
+  .map-topline #share-button {
+    margin-left: auto;
+  }
+}
+@media (max-width: 820px) {
+  .annotations-toggle span {
+    display: inline !important;
+  }
+  .annotations-toggle {
+    font-size: 10px;
+  }
+  .annotations-panel {
+    left: 68px;
+    top: 65px;
+    width: 220px;
+    padding: 13px;
+  }
+  .annotation-name {
+    font-size: 10px;
+  }
+  .object-card {
+    max-height: calc(100% - 200px);
+  }
+}
+@media (max-width: 640px) {
+  .annotations-toggle {
+    margin-left: 0;
+  }
+  .annotations-panel {
+    left: 15px;
+    top: 60px;
+    width: 252px;
+    max-height: calc(100% - 220px);
+    overflow-y: auto;
+  }
+  .annotations-panel:not([hidden]) ~ .object-card {
+    display: none;
+  }
+  .annotation-tooltip {
+    width: 235px;
+  }
+  .annotation-tooltip h3 {
+    font-size: 17px;
+  }
+  .annotation-tooltip p {
+    font-size: 10px;
+  }
+  .object-card {
+    max-height: calc(100% - 250px);
+  }
+  .map-topline {
+    gap: 10px;
+  }
+}

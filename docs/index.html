@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111619" />
+    <meta
+      name="description"
+      content="用中文慢慢逛宇宙。探索欧几里得的真实巡天影像，认识星系、星云与深空。"
+    />
+    <title>星海漫游 · 用中文逛宇宙</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="stylesheet" href="./css/atlas.css" />
+    <link rel="stylesheet" href="./css/annotations.css" />
+  </head>
+  <body>
+    <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="i-search" viewBox="0 0 24 24">
+          <circle cx="10.8" cy="10.8" r="6.4" />
+          <path d="m16 16 4.2 4.2" />
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" /></symbol>
+        <symbol id="i-star" viewBox="0 0 24 24">
+          <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9Z" />
+        </symbol>
+        <symbol id="i-compass" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="8.5" />
+          <path d="m15.7 8.3-2 5.4-5.4 2 2-5.4Z" />
+        </symbol>
+        <symbol id="i-grid" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="8.5" />
+          <ellipse cx="12" cy="12" rx="3.8" ry="8.5" />
+          <path d="M4 8.5h16M3.5 15h17" />
+        </symbol>
+        <symbol id="i-home" viewBox="0 0 24 24">
+          <path d="m4 11 8-7 8 7M7 9v11h10V9m-7 11v-6h4v6" />
+        </symbol>
+        <symbol id="i-expand" viewBox="0 0 24 24">
+          <path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5" />
+        </symbol>
+        <symbol id="i-crosshair" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="6.5" />
+          <path d="M12 2v5m0 10v5M2 12h5m10 0h5" />
+        </symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></symbol>
+        <symbol id="i-link" viewBox="0 0 24 24">
+          <path
+            d="m9 15 6-6m-6 9-1 1a4.2 4.2 0 0 1-6-6l4-4a4.2 4.2 0 0 1 6 0m0-3 1-1a4.2 4.2 0 0 1 6 6l-4 4a4.2 4.2 0 0 1-6 0"
+          />
+        </symbol>
+        <symbol id="i-shuffle" viewBox="0 0 24 24">
+          <path
+            d="M4 6h3c5 0 5 12 10 12h3m-4-4 4 4-4 4M4 18h3c1.4 0 2.4-1 3.3-2.5M13.7 8.5C14.6 7 15.6 6 17 6h3m-4-4 4 4-4 4"
+          />
+        </symbol>
+        <symbol id="i-layers" viewBox="0 0 24 24">
+          <path d="m12 3 9 5-9 5-9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5" />
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" /></symbol>
+      </defs>
+    </svg>
+    <header class="topbar">
+      <button class="icon-button mobile-only" id="menu-button" aria-label="打开探索列表">
+        <svg><use href="#i-menu" /></svg>
+      </button>
+      <a class="brand" href="./" aria-label="星海漫游首页"
+        ><span class="brand-orbit"><i></i></span
+        ><span>星海漫游<small>EUCLID & BEYOND</small></span></a
+      >
+      <nav class="main-nav" aria-label="主导航">
+        <button class="nav-tab active" data-tab="explore">探索天空</button
+        ><button class="nav-tab" data-tab="saved">我的收藏<span id="saved-count">0</span></button>
+      </nav>
+      <form id="search-form" class="search-box" role="search" autocomplete="off">
+        <svg><use href="#i-search" /></svg
+        ><input
+          id="search-input"
+          type="search"
+          placeholder="搜索中文名、编号或坐标"
+          aria-label="搜索精选天体或输入赤经赤纬坐标"
+          aria-controls="search-results"
+          aria-expanded="false"
+        /><kbd>/</kbd>
+        <div id="search-results" class="search-results" hidden></div>
+      </form>
+      <button id="about-button" class="about-button" aria-label="使用说明与数据来源">
+        关于这片星海 <span>↗</span>
+      </button>
+    </header>
+
+    <aside class="sidebar" id="sidebar" aria-label="探索与收藏">
+      <nav class="mobile-tabs" aria-label="移动端导航">
+        <button class="nav-tab active" data-tab="explore">探索天空</button
+        ><button class="nav-tab" data-tab="saved">我的收藏</button>
+      </nav>
+      <div class="sidebar-intro">
+        <span class="eyebrow" id="sidebar-eyebrow">THE SKY IS OPEN</span>
+        <h1 id="sidebar-title">找一片宇宙，<br />慢慢看。</h1>
+        <p id="sidebar-description">从欧几里得的深场出发，<br />让好奇心带路。</p>
+        <button id="random-button" class="wander-button">
+          <svg><use href="#i-shuffle" /></svg> 随便逛逛 <svg><use href="#i-arrow" /></svg>
+        </button>
+      </div>
+      <div class="list-heading">
+        <h2 id="list-title">值得停留的地方</h2>
+        <span id="target-count"></span>
+      </div>
+      <div class="filter-row" id="filters" role="group" aria-label="按天体类型筛选">
+        <button class="filter active" data-filter="all">全部</button
+        ><button class="filter" data-filter="deep">深场</button
+        ><button class="filter" data-filter="galaxy">星系</button
+        ><button class="filter" data-filter="nebula">星云</button
+        ><button class="filter" data-filter="star">恒星</button
+        ><button class="filter" data-filter="structure">结构</button>
+      </div>
+      <div class="target-list" id="target-list" aria-live="polite"></div>
+      <footer class="sidebar-footer">
+        <a href="https://github.com/thr1345833940-bot/euclid-wander/releases" target="_blank" rel="noopener noreferrer">项目版本</a>
+        <span class="footer-right">保持好奇 · 向外看</span>
+      </footer>
+    </aside>
+
+    <main class="sky-area" id="sky-area" aria-label="交互式天文影像">
+      <div id="sky" role="img" aria-label="可拖动和缩放的真实天文巡天图像"></div>
+      <div class="map-vignette" aria-hidden="true"></div>
+      <div id="annotation-overlay" class="annotation-overlay" aria-label="天体名称标注"></div>
+      <aside id="annotations-panel" class="annotations-panel" aria-label="名称图层选择"></aside>
+      <div id="annotation-tooltip" class="annotation-tooltip" role="tooltip" hidden></div>
+      <div id="startup" class="startup">
+        <span class="loader-orbit"></span>
+        <h2>正在打开这片天空</h2>
+        <p id="startup-message">启动本地天图引擎…</p>
+        <button id="startup-retry" hidden>重新打开</button>
+      </div>
+      <div class="map-topline">
+        <div class="live-label"><span></span> REAL SKY, REAL WONDER</div>
+        <button
+          class="map-small-button annotations-toggle"
+          id="annotations-toggle"
+          aria-expanded="true"
+          aria-controls="annotations-panel"
+        >
+          <svg><use href="#i-layers" /></svg><span>名称图层 · 4</span></button
+        ><button class="map-small-button" id="share-button" title="复制当前视野链接">
+          <svg><use href="#i-link" /></svg><span>分享视野</span>
+        </button>
+      </div>
+
+      <section class="object-card" id="object-card" aria-label="精选天体介绍">
+        <div class="object-card-top">
+          <span id="object-type" class="object-type"></span
+          ><button
+            class="icon-button"
+            id="collapse-card"
+            aria-label="收起天体介绍"
+            aria-expanded="true"
+          >
+            <svg><use href="#i-close" /></svg>
+          </button>
+        </div>
+        <span class="card-kicker" id="object-eyebrow"></span>
+        <h2 id="object-name"></h2>
+        <p class="designation" id="object-designation"></p>
+        <div id="object-body">
+          <p class="object-description" id="object-description"></p>
+          <div class="look-for">
+            <span class="look-heading"
+              ><svg><use href="#i-search" /></svg> 可以留意</span
+            >
+            <p id="object-look"></p>
+          </div>
+          <p id="object-provenance" class="object-provenance"></p>
+          <a
+            id="coordinate-source"
+            class="coordinate-source"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            hidden
+            >目录坐标与分类 ↗</a
+          >
+          <div class="object-actions">
+            <button id="locate-button">
+              <svg><use href="#i-crosshair" /></svg> 回到这里</button
+            ><a id="object-source" href="#" target="_blank" rel="noopener noreferrer">原始资料 ↗</a>
+          </div>
+        </div>
+      </section>
+      <button id="reopen-card" class="reopen-card" hidden>
+        <svg><use href="#i-compass" /></svg> 天体小记
+      </button>
+
+      <div class="map-tools" aria-label="天图操作">
+        <button id="zoom-in" class="tool" title="放大" aria-label="放大">＋</button
+        ><button id="zoom-out" class="tool" title="缩小" aria-label="缩小">−</button
+        ><span class="tool-divider"></span
+        ><button
+          id="grid-button"
+          class="tool"
+          title="坐标网格"
+          aria-label="显示坐标网格"
+          aria-pressed="false"
+        >
+          <svg><use href="#i-grid" /></svg></button
+        ><button id="reset-button" class="tool" title="回到推荐视野" aria-label="回到推荐视野">
+          <svg><use href="#i-home" /></svg></button
+        ><button
+          id="immersive-button"
+          class="tool"
+          title="沉浸浏览"
+          aria-label="沉浸浏览"
+          aria-pressed="false"
+        >
+          <svg><use href="#i-expand" /></svg>
+        </button>
+      </div>
+
+      <section class="layer-panel" aria-label="影像图层">
+        <div class="layer-label">
+          <svg><use href="#i-layers" /></svg><span>正在通过这双眼睛看宇宙</span
+          ><span class="connection" id="connection">连接中</span>
+        </div>
+        <select id="survey-select" aria-label="选择影像来源"></select>
+        <div class="layer-bottom">
+          <span id="layer-detail">影像按需加载</span
+          ><button id="layer-home" title="前往此图层的推荐区域">去看看 ↗</button>
+        </div>
+        <p id="coverage-note" class="coverage-note" hidden></p>
+      </section>
+
+      <div class="view-hint" id="view-hint">拖动天空 · 滚轮缩放 · 悬停名称认识天体</div>
+      <button id="save-button" class="save-button">
+        <svg><use href="#i-star" /></svg><span>收藏这片天空</span>
+      </button>
+      <div class="map-footer">
+        <span id="coordinates">RA —　DEC —</span
+        ><span class="scale"><i></i><span id="fov-label">视野 —</span></span
+        ><button id="credits-button">影像与数据来源 ↗</button>
+      </div>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <dialog id="about-dialog">
+      <div class="dialog-header">
+        <span class="eyebrow">A SMALL WINDOW INTO THE UNIVERSE</span
+        ><button id="close-dialog" class="icon-button" aria-label="关闭说明">
+          <svg><use href="#i-close" /></svg>
+        </button>
+      </div>
+      <h2>用中文，慢慢逛宇宙。</h2>
+      <p>
+        拖动天图改变方向，滚轮或缩放按钮调整视野。左边是精选地点，右边是中文小记。影像切换会保持天球位置；「去看看」会前往该图层的推荐区域。
+      </p>
+      <h3>这次能看什么？</h3>
+      <p>
+        本版接入经过验证的欧几里得影像和全天巡天。每个图层单独标明版本；最新 DR1
+        暂未接入。欧几里得仅覆盖部分天空，离开观测范围后可能出现空白，可切换 DSS2 全天底图。
+      </p>
+      <h3>真实影像，按需加载</h3>
+      <p>
+        精选介绍随网站提供，影像瓦片从科研机构按需加载。开启「补充 SIMBAD
+        目录目标」后，网站才会按当前视野查询目录。
+      </p>
+      <p>
+        精选目标的中文简介经过资料整理，坐标用于浏览定位。收藏保存在当前浏览器。悬停标注可看简介，点击可展开资料。搜索支持已收录的中文名称、编号，以及两个以度为单位的坐标，例如
+        <code>269.73 66.02</code>。
+      </p>
+      <div id="source-credits" class="source-credits"></div>
+      <p class="dialog-footnote">
+        天图引擎
+        <a href="https://aladin.cds.unistra.fr/" target="_blank" rel="noopener noreferrer"
+          >Aladin Lite 3.8.2</a
+        >
+        · 欧几里得影像 ESA/Euclid/Euclid Consortium/NASA；具体处理与署名见各图层来源。
+      </p>
+    </dialog>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
