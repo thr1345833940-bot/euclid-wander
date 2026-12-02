@@ -1,0 +1,476 @@
+[
+  {
+    "id": "galaxy-ngc1275",
+    "distancePc": 75000000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/",
+    "note": "英仙座星系团成员，按 NED-D 及星系团距离作近似值。"
+  },
+  {
+    "id": "galaxy-ngc1272",
+    "distancePc": 75000000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/",
+    "note": "英仙座星系团成员，按 NED-D 及星系团距离作近似值。"
+  },
+  {
+    "id": "galaxy-ngc1277",
+    "distancePc": 73000000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/",
+    "note": "按英仙座星系团附近星系的距离估计。"
+  },
+  {
+    "id": "galaxy-ngc1278",
+    "distancePc": 75000000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/",
+    "note": "英仙座星系团成员，按 NED-D 及星系团距离作近似值。"
+  },
+  {
+    "id": "galaxy-ngc6552",
+    "distancePc": 75000000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/",
+    "note": "按红移距离的低精度近似值，适合分层浏览，不用于精密测量。"
+  },
+  {
+    "id": "galaxy-ngc6505",
+    "distancePc": 180000000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/",
+    "note": "按 NED 红移距离的近似值。"
+  },
+  {
+    "id": "galaxy-ngc6744",
+    "distancePc": 9500000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-ic342",
+    "distancePc": 3300000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-ngc6822",
+    "distancePc": 500000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-m31",
+    "distancePc": 785000,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-m32",
+    "distancePc": 790000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-m110",
+    "distancePc": 800000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-m33",
+    "distancePc": 860000,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-m51",
+    "distancePc": 8600000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-ngc5195",
+    "distancePc": 8200000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-m81",
+    "distancePc": 3600000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-m82",
+    "distancePc": 3600000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-m87",
+    "distancePc": 16400000,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-m104",
+    "distancePc": 9550000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-m63",
+    "distancePc": 29300000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-m64",
+    "distancePc": 17300000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-m101",
+    "distancePc": 6400000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-m83",
+    "distancePc": 4900000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-ngc1365",
+    "distancePc": 18100000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "galaxy-ngc1300",
+    "distancePc": 18800000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "star-sirius",
+    "distancePc": 2.64,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-vega",
+    "distancePc": 7.68,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-polaris",
+    "distancePc": 133,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-betelgeuse",
+    "distancePc": 197,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-rigel",
+    "distancePc": 264,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-alnitak",
+    "distancePc": 387,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-deneb",
+    "distancePc": 800,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-arcturus",
+    "distancePc": 11.3,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-capella",
+    "distancePc": 12.9,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-procyon",
+    "distancePc": 3.51,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-altair",
+    "distancePc": 5.13,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-aldebaran",
+    "distancePc": 20.4,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-antares",
+    "distancePc": 170,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-regulus",
+    "distancePc": 24.3,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-spica",
+    "distancePc": 77,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-fomalhaut",
+    "distancePc": 7.7,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-canopus",
+    "distancePc": 95,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-alpha-centauri",
+    "distancePc": 1.302,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-pollux",
+    "distancePc": 10.3,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "star-castor",
+    "distancePc": 15.6,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://bailer-jones.www3.mpia.de/gedr3_distances.html"
+  },
+  {
+    "id": "nebula-ngc6543",
+    "distancePc": 1000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%206543"
+  },
+  {
+    "id": "nebula-m78",
+    "distancePc": 400,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2078"
+  },
+  {
+    "id": "nebula-ngc2064",
+    "distancePc": 400,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%202064"
+  },
+  {
+    "id": "nebula-ngc2067",
+    "distancePc": 400,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%202067"
+  },
+  {
+    "id": "nebula-ngc2071",
+    "distancePc": 400,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%202071"
+  },
+  {
+    "id": "nebula-b33",
+    "distancePc": 400,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NAME%20Horsehead%20Nebula"
+  },
+  {
+    "id": "nebula-ic434",
+    "distancePc": 400,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=IC%20434"
+  },
+  {
+    "id": "nebula-ngc2023",
+    "distancePc": 400,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%202023"
+  },
+  {
+    "id": "nebula-ngc2024",
+    "distancePc": 400,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%202024"
+  },
+  {
+    "id": "nebula-m42",
+    "distancePc": 414,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2042"
+  },
+  {
+    "id": "nebula-m43",
+    "distancePc": 414,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2043"
+  },
+  {
+    "id": "nebula-m1",
+    "distancePc": 2000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%201"
+  },
+  {
+    "id": "nebula-m57",
+    "distancePc": 700,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2057"
+  },
+  {
+    "id": "nebula-m27",
+    "distancePc": 405,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2027"
+  },
+  {
+    "id": "nebula-ngc7293",
+    "distancePc": 219,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%207293"
+  },
+  {
+    "id": "nebula-ngc3372",
+    "distancePc": 2300,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC%203372"
+  },
+  {
+    "id": "nebula-m8",
+    "distancePc": 1250,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%208"
+  },
+  {
+    "id": "nebula-m20",
+    "distancePc": 1680,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%2020"
+  },
+  {
+    "id": "structure-perseus",
+    "distancePc": 75000000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "structure-abell2390",
+    "distancePc": 900000000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "structure-ngc6397",
+    "distancePc": 2300,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://heasarc.gsfc.nasa.gov/W3Browse/all/globclust.html"
+  },
+  {
+    "id": "structure-pleiades",
+    "distancePc": 136,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://vizier.cfa.harvard.edu/viz-bin/w/VizieR-3?-source=J/A+A/686/A42"
+  },
+  {
+    "id": "structure-hyades",
+    "distancePc": 47.5,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://vizier.cfa.harvard.edu/viz-bin/w/VizieR-3?-source=J/A+A/686/A42"
+  },
+  {
+    "id": "structure-m13",
+    "distancePc": 7100,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://heasarc.gsfc.nasa.gov/W3Browse/all/globclust.html"
+  },
+  {
+    "id": "structure-m22",
+    "distancePc": 3200,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://heasarc.gsfc.nasa.gov/W3Browse/all/globclust.html"
+  },
+  {
+    "id": "structure-m10",
+    "distancePc": 4400,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://heasarc.gsfc.nasa.gov/W3Browse/all/globclust.html"
+  },
+  {
+    "id": "structure-ngc6752",
+    "distancePc": 4000,
+    "distanceQuality": "catalog",
+    "sourceUrl": "https://heasarc.gsfc.nasa.gov/W3Browse/all/globclust.html"
+  },
+  {
+    "id": "structure-fornax",
+    "distancePc": 20000000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "structure-virgo",
+    "distancePc": 16500000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "structure-coma",
+    "distancePc": 100000000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "structure-dorado",
+    "distancePc": 15000000,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://ned.ipac.caltech.edu/Library/Distances/"
+  },
+  {
+    "id": "structure-orion-cloud",
+    "distancePc": 414,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Orion%20Molecular%20Cloud"
+  },
+  {
+    "id": "structure-pillars",
+    "distancePc": 1700,
+    "distanceQuality": "approximate",
+    "sourceUrl": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Eagle%20Nebula"
+  }
+]

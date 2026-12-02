@@ -1,6 +1,14 @@
 import A from '../vendor/aladin-lite-3.8.2/dist/aladin.js';
 import { AnnotationLayers } from './annotations.js';
-import { annotationTarget, categoryOf, loadTargets, searchTargets } from './targets.js';
+import {
+  DISTANCE_PRESETS,
+  annotationTarget,
+  categoryOf,
+  filterTargets,
+  formatDistance,
+  loadTargets,
+  searchTargets,
+} from './targets.js';
 import { angularDistance, formatFov, parseCoordinateSearch, validPosition } from './coordinates.js';
 import { SURVEYS, loadSurveyLayer, withTimeout } from './surveys.js';
 
@@ -15,8 +23,15 @@ const state = {
   survey: null,
   annotations: null,
   tab: 'explore',
-  filter: 'all',
+  catalogFilter: {
+    category: 'all',
+    distancePreset: 'all',
+    minPc: null,
+    maxPc: null,
+    includeUnknown: true,
+  },
   saved: [],
+  history: [],
   switchToken: 0,
   grid: false,
   ready: false,
@@ -32,6 +47,101 @@ function notify(message, duration = 4200) {
   state.toastTimer = setTimeout(() => {
     $('toast').hidden = true;
   }, duration);
+}
+
+function currentViewSnapshot() {
+  if (!state.sky || !state.survey) return null;
+  const [ra, dec] = state.sky.getRaDec();
+  return {
+    ra,
+    dec,
+    fov: state.sky.getFov()[0],
+    surveyId: state.survey.id,
+    targetId: state.selected?.id || null,
+  };
+}
+
+function pushHistory() {
+  const snapshot = currentViewSnapshot();
+  if (!snapshot) return;
+  const previous = state.history.at(-1);
+  if (
+    previous &&
+    previous.surveyId === snapshot.surveyId &&
+    previous.targetId === snapshot.targetId &&
+    angularDistance(previous.ra, previous.dec, snapshot.ra, snapshot.dec) < 0.00001 &&
+    Math.abs(Math.log(previous.fov / snapshot.fov)) < 0.002
+  )
+    return;
+  state.history.push(snapshot);
+  if (state.history.length > 30) state.history.shift();
+  updateHistoryButton();
+}
+
+function updateHistoryButton() {
+  const button = $('back-button');
+  if (!button) return;
+  button.disabled = !state.history.length;
+  button.title = state.history.length ? '返回上一视野' : '还没有上一视野';
+}
+
+function filterValues() {
+  return state.catalogFilter;
+}
+
+function syncFilterControls() {
+  const filter = state.catalogFilter;
+  document.querySelectorAll('.filter').forEach((button) =>
+    button.classList.toggle('active', button.dataset.filter === filter.category),
+  );
+  const distance = $('distance-filter');
+  if (distance) distance.value = filter.distancePreset;
+  const unknown = $('distance-unknown');
+  if (unknown) {
+    unknown.checked = filter.includeUnknown;
+    unknown.disabled = filter.distancePreset === 'unknown';
+  }
+  const min = $('distance-min');
+  const max = $('distance-max');
+  const displayLightYears = (pc) => String(Number((pc * 3.26156).toFixed(2)));
+  if (min) min.value = Number.isFinite(filter.minPc) ? displayLightYears(filter.minPc) : '';
+  if (max) max.value = Number.isFinite(filter.maxPc) ? displayLightYears(filter.maxPc) : '';
+}
+
+function setDistanceFilter(presetId) {
+  const selectedId = Object.hasOwn(DISTANCE_PRESETS, presetId) ? presetId : 'all';
+  const preset = DISTANCE_PRESETS[selectedId];
+  state.catalogFilter = {
+    ...state.catalogFilter,
+    distancePreset: selectedId,
+    minPc: preset.minPc,
+    maxPc: preset.maxPc,
+    includeUnknown: selectedId === 'all' || state.catalogFilter.includeUnknown,
+  };
+  syncFilterControls();
+  renderList();
+  state.annotations?.schedule();
+}
+
+function setCustomDistanceFilter() {
+  const minText = $('distance-min')?.value.trim() || '';
+  const maxText = $('distance-max')?.value.trim() || '';
+  const minValue = minText === '' ? null : Number(minText);
+  const maxValue = maxText === '' ? null : Number(maxText);
+  const minPc = Number.isFinite(minValue) && minValue >= 0 ? minValue / 3.26156 : null;
+  const maxPc = Number.isFinite(maxValue) && maxValue >= 0 ? maxValue / 3.26156 : null;
+  if ((minText && minPc === null) || (maxText && maxPc === null)) {
+    notify('请输入非负的光年数值。');
+    return;
+  }
+  if (minPc !== null && maxPc !== null && minPc > maxPc) {
+    notify('距离范围的下限不能大于上限。');
+    return;
+  }
+  state.catalogFilter = { ...state.catalogFilter, distancePreset: 'all', minPc, maxPc };
+  syncFilterControls();
+  renderList();
+  state.annotations?.schedule();
 }
 
 function readSaved() {
@@ -90,11 +200,13 @@ function makeTargetButton(target, saved = false) {
   const name = document.createElement('strong');
   name.textContent = target.name;
   const sub = document.createElement('small');
+  const distance = Number.isFinite(target.distancePc) ? ` · ${formatDistance(target)}` : '';
+  const surveyShort = SURVEYS.find((survey) => survey.id === target.surveyId)?.short || '全天定位';
   sub.textContent = saved
-    ? `${SURVEYS.find((s) => s.id === target.surveyId)?.short} · ${formatFov(target.fov)}`
+    ? `${surveyShort} · ${formatFov(target.fov)}${distance}`
     : target.category === 'deep'
-      ? '欧几里得 Q1 · 彩色深场'
-      : `${target.type} · ${target.surveyId === 'dss' ? '全天定位' : 'Euclid Q1'}`;
+      ? `${surveyShort} · 彩色深场${distance}`
+      : `${target.type} · ${surveyShort}${distance}`;
   text.append(name, sub);
   button.append(icon, text);
   button.insertAdjacentHTML('beforeend', svg('arrow'));
@@ -116,9 +228,7 @@ function renderList() {
     : '从欧几里得的深场出发，<br>让好奇心带路。';
   $('list-title').textContent = savedTab ? '我的天空' : '值得停留的地方';
   $('filters').hidden = savedTab;
-  const targets = savedTab
-    ? state.saved
-    : state.targets.filter((t) => state.filter === 'all' || categoryOf(t) === state.filter);
+  const targets = savedTab ? state.saved : filterTargets(state.targets, filterValues());
   $('target-count').textContent = String(targets.length).padStart(2, '0');
   if (!targets.length) {
     const p = document.createElement('p');
@@ -156,6 +266,14 @@ function showCard(target) {
   $('object-eyebrow').textContent = target.eyebrow;
   $('object-name').textContent = target.name;
   $('object-designation').textContent = target.designation;
+  const distance = $('object-distance');
+  if (distance) {
+    distance.textContent = Number.isFinite(target.distancePc)
+      ? `距离：${formatDistance(target)} · ${target.distanceQuality === 'catalog' ? '目录估计' : '近似值'}`
+      : '距离：暂未提供可靠的统一估计';
+    distance.title = target.distanceNote || target.distanceSourceUrl || '';
+    distance.classList.toggle('is-known', Number.isFinite(target.distancePc));
+  }
   $('object-description').textContent = target.description;
   $('object-look').textContent = target.lookFor;
   $('object-source').href = target.sourceUrl;
@@ -166,6 +284,9 @@ function showCard(target) {
       : '精选观测区域 · 位置用于浏览导航';
   $('coordinate-source').hidden = !target.coordinateSourceUrl;
   if (target.coordinateSourceUrl) $('coordinate-source').href = target.coordinateSourceUrl;
+  const distanceSource = $('distance-source');
+  distanceSource.hidden = !target.distanceSourceUrl;
+  if (target.distanceSourceUrl) distanceSource.href = target.distanceSourceUrl;
   state.annotations?.setSelected(target.annotationId);
   $('object-card').hidden = false;
   $('reopen-card').hidden = true;
@@ -181,6 +302,7 @@ function clearCard() {
 }
 
 async function visitTarget(target, { switchSurvey = true } = {}) {
+  pushHistory();
   state.selected = target;
   showCard(target);
   renderList();
@@ -195,6 +317,20 @@ async function visitTarget(target, { switchSurvey = true } = {}) {
   updateCoordinates();
 }
 
+function visitNearby() {
+  if (!state.selected) return notify('先打开一个天体，再寻找它附近的目标。');
+  const candidates = filterTargets(state.targets, filterValues())
+    .filter((target) => target.id !== state.selected.id)
+    .sort(
+      (a, b) =>
+        angularDistance(state.selected.ra, state.selected.dec, a.ra, a.dec) -
+        angularDistance(state.selected.ra, state.selected.dec, b.ra, b.dec),
+    );
+  const target = candidates[0];
+  if (target) return visitTarget(target);
+  notify('当前筛选条件下，没有已收录的附近目标。');
+}
+
 function updateCoordinates() {
   if (!state.sky) return;
   const [ra, dec] = state.sky.getRaDec();
@@ -202,10 +338,15 @@ function updateCoordinates() {
   $('coordinates').textContent =
     `RA ${ra.toFixed(4)}°　DEC ${dec >= 0 ? '+' : ''}${dec.toFixed(4)}°`;
   $('fov-label').textContent = `视野 ${formatFov(fov)}`;
-  const outside = state.survey?.limited && angularDistance(ra, dec, ...state.survey.center) > 2.6;
+  const outside =
+    state.survey?.limited &&
+    angularDistance(ra, dec, ...state.survey.center) > (state.survey.coverageRadius || 2.6);
   $('coverage-note').hidden = !outside;
   $('coverage-note').textContent =
-    '已远离此深场的推荐区域。若出现空白，可点「去看看」返回，或切换 DSS2 全天底图。';
+    state.survey?.target
+      ? '已远离此图层的推荐区域。若出现空白，可点「去看看」返回，或切换全天图层。'
+      : '已离开此图层的覆盖区域。若出现空白，请切换全天图层。';
+  updateHistoryButton();
   updateSaveButton();
   state.annotations?.viewChanged();
 }
@@ -230,8 +371,11 @@ async function chooseSurvey(id, { fallback = true } = {}) {
     $('save-button').disabled = false;
     $('share-button').disabled = false;
     $('connection').textContent = '已连接';
-    $('layer-detail').textContent = survey.detail;
+    $('layer-detail').textContent = [survey.detail, survey.coverage].filter(Boolean).join(' · ');
     $('survey-select').value = survey.id;
+    const home = $('layer-home');
+    home.hidden = !survey.target;
+    home.title = survey.target ? '前往此图层的推荐区域' : '';
     $('sky').setAttribute('aria-label', `${survey.name}，可拖动和缩放的真实天文影像`);
     updateCoordinates();
     return true;
@@ -308,6 +452,12 @@ function saveView() {
 }
 
 async function restoreView(view) {
+  pushHistory();
+  await restoreSnapshot(view);
+  $('sidebar').classList.remove('open');
+}
+
+async function restoreSnapshot(view) {
   const target = state.targetsById.get(view.targetId);
   if (target) {
     state.selected = target;
@@ -319,7 +469,14 @@ async function restoreView(view) {
   state.sky.setFoV(view.fov);
   await chooseSurvey(view.surveyId);
   updateCoordinates();
-  $('sidebar').classList.remove('open');
+}
+
+async function goBack() {
+  const previous = state.history.pop();
+  updateHistoryButton();
+  if (!previous) return;
+  await restoreSnapshot(previous);
+  notify('已回到上一片天空。', 2200);
 }
 
 function searchSuggestions() {
@@ -371,6 +528,7 @@ function searchSuggestions() {
 async function search(value) {
   const coords = parseCoordinateSearch(value);
   if (coords) {
+    pushHistory();
     state.sky.gotoRaDec(...coords);
     state.sky.setFoV(0.75);
     clearCard();
@@ -398,6 +556,12 @@ async function shareView() {
     survey: state.survey.id,
   });
   if (state.selected) params.set('target', state.selected.id);
+  const filter = state.catalogFilter;
+  if (filter.category !== 'all') params.set('category', filter.category);
+  if (filter.distancePreset !== 'all') params.set('distance', filter.distancePreset);
+  if (Number.isFinite(filter.minPc)) params.set('minly', Number((filter.minPc * 3.26156).toFixed(2)));
+  if (Number.isFinite(filter.maxPc)) params.set('maxly', Number((filter.maxPc * 3.26156).toFixed(2)));
+  if (!filter.includeUnknown) params.set('unknown', '0');
   const url = `${location.origin}${location.pathname}#${params}`;
   try {
     await navigator.clipboard.writeText(url);
@@ -427,7 +591,32 @@ function readSharedView() {
     !SURVEYS.some((s) => s.id === params.get('survey'))
   )
     return null;
-  return { ra, dec, fov, surveyId: params.get('survey'), targetId: params.get('target') };
+  const category = params.get('category') || 'all';
+  const distancePreset = params.get('distance') || 'all';
+  if (!['all', 'deep', 'galaxy', 'nebula', 'star', 'structure'].includes(category)) return null;
+  if (!Object.hasOwn(DISTANCE_PRESETS, distancePreset)) return null;
+  const minLy = params.has('minly') ? Number(params.get('minly')) : null;
+  const maxLy = params.has('maxly') ? Number(params.get('maxly')) : null;
+  if (
+    (minLy !== null && (!Number.isFinite(minLy) || minLy < 0)) ||
+    (maxLy !== null && (!Number.isFinite(maxLy) || maxLy < 0)) ||
+    (minLy !== null && maxLy !== null && minLy > maxLy)
+  )
+    return null;
+  return {
+    ra,
+    dec,
+    fov,
+    surveyId: params.get('survey'),
+    targetId: params.get('target'),
+    filter: {
+      category,
+      distancePreset,
+      minPc: minLy === null ? DISTANCE_PRESETS[distancePreset].minPc : minLy / 3.26156,
+      maxPc: maxLy === null ? DISTANCE_PRESETS[distancePreset].maxPc : maxLy / 3.26156,
+      includeUnknown: params.get('unknown') !== '0',
+    },
+  };
 }
 
 function bindControls() {
@@ -442,20 +631,31 @@ function bindControls() {
   );
   document.querySelectorAll('.filter').forEach((button) =>
     button.addEventListener('click', () => {
-      state.filter = button.dataset.filter;
-      document
-        .querySelectorAll('.filter')
-        .forEach((b) => b.classList.toggle('active', b === button));
+      state.catalogFilter = { ...state.catalogFilter, category: button.dataset.filter };
+      syncFilterControls();
       renderList();
+      state.annotations?.schedule();
     }),
   );
+  $('distance-filter')?.addEventListener('change', (event) => setDistanceFilter(event.target.value));
+  $('distance-min')?.addEventListener('change', setCustomDistanceFilter);
+  $('distance-max')?.addEventListener('change', setCustomDistanceFilter);
+  $('distance-unknown')?.addEventListener('change', (event) => {
+    state.catalogFilter = { ...state.catalogFilter, includeUnknown: event.target.checked };
+    renderList();
+    state.annotations?.schedule();
+  });
   $('random-button').addEventListener('click', () => {
-    const candidates = state.targets.filter(
-      (t) => t.id !== state.selected?.id && t.category === 'deep',
+    let candidates = filterTargets(state.targets, filterValues()).filter(
+      (t) => t.id !== state.selected?.id,
     );
+    if (!candidates.length)
+      candidates = state.targets.filter((target) => target.id !== state.selected?.id);
     const target = candidates[Math.floor(Math.random() * candidates.length)];
     if (target) visitTarget(target);
   });
+  $('back-button')?.addEventListener('click', goBack);
+  $('nearby-button')?.addEventListener('click', visitNearby);
   $('survey-select').addEventListener('change', (event) => chooseSurvey(event.target.value));
   $('layer-home').addEventListener('click', () => {
     const source = SURVEYS.find((s) => s.id === $('survey-select').value);
@@ -470,6 +670,7 @@ function bindControls() {
   );
   const locate = () => {
     if (state.selected) {
+      pushHistory();
       state.sky?.gotoRaDec(state.selected.ra, state.selected.dec);
       state.sky?.setFoV(state.selected.fov);
       updateCoordinates();
@@ -585,6 +786,11 @@ async function start() {
     $('startup-message').textContent = '打开欧几里得北天深场…';
     await withTimeout(A.init, 15000);
     const shared = readSharedView();
+    if (shared?.filter) {
+      state.catalogFilter = shared.filter;
+      syncFilterControls();
+      renderList();
+    }
     const initialSurvey = SURVEYS.find((s) => s.id === shared?.surveyId) || SURVEYS[0];
     // Explicit service URLs avoid a runtime dependency on the CDS discovery registry.
     state.sky = A.aladin('#sky', {
@@ -617,6 +823,7 @@ async function start() {
     state.annotations = new AnnotationLayers({
       sky: state.sky,
       entries,
+      getFilter: () => state.catalogFilter,
       onSelect(entry) {
         state.selected = state.targetsById.get(entry.id) || annotationTarget(entry);
         showCard(state.selected);
@@ -644,6 +851,8 @@ async function start() {
       $('reopen-card').hidden = false;
     }
     await chooseSurvey(initialSurvey.id);
+    syncFilterControls();
+    updateHistoryButton();
     updateCoordinates();
   } catch (error) {
     console.error(error);

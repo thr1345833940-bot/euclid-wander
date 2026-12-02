@@ -1,13 +1,14 @@
-import { CATEGORY_INFO } from './targets.js';
+import { CATEGORY_INFO, filterTargets, formatDistance } from './targets.js';
 import { angularDistance, validPosition } from './coordinates.js';
 import { directoryDescription, queryCatalog } from './catalog-client.js';
 
 const SETTINGS_KEY = 'euclid-wander.annotations.v1';
 
 export class AnnotationLayers {
-  constructor({ sky, entries, onSelect }) {
+  constructor({ sky, entries, getFilter = () => ({}), onSelect }) {
     this.sky = sky;
     this.entries = entries;
+    this.getFilter = getFilter;
     this.onSelect = onSelect;
     this.markers = new Map();
     this.remote = [];
@@ -219,7 +220,7 @@ export class AnnotationLayers {
   render() {
     const bounds = this.root.getBoundingClientRect();
     if (!bounds.width || !bounds.height) return;
-    const all = this.allEntries();
+    const all = filterTargets(this.allEntries(), this.getFilter());
     const total = Object.fromEntries(Object.keys(CATEGORY_INFO).map((k) => [k, 0]));
     const visible = { ...total };
     const items = [];
@@ -336,6 +337,11 @@ export class AnnotationLayers {
     const summary = document.createElement('p');
     summary.textContent = entry.summary || directoryDescription(entry);
     this.tooltip.append(category, name, subtype, summary);
+    if (Number.isFinite(entry.distancePc)) {
+      const distance = document.createElement('small');
+      distance.textContent = `距离：${formatDistance(entry)}${entry.distanceQuality === 'approximate' ? '（近似）' : ''}`;
+      this.tooltip.append(distance);
+    }
     if (entry.positionNote && entry.category === 'structure') {
       const note = document.createElement('p');
       note.className = 'tooltip-position';

@@ -10,6 +10,16 @@ export const CATEGORY_INFO = {
   other: { name: '其他目录目标', color: '#a1b0ba', symbol: '·' },
 };
 
+export const DISTANCE_PRESETS = {
+  all: { label: '所有距离', minPc: null, maxPc: null, unknownOnly: false },
+  nearby: { label: '近邻 · ≤100 光年', minPc: 0, maxPc: 30.656, unknownOnly: false },
+  milkyWay: { label: '银河系内 · 100–10 万光年', minPc: 30.656, maxPc: 30660, unknownOnly: false },
+  localGroup: { label: '本地星系群 · 10 万–1,000 万光年', minPc: 30660, maxPc: 3066000, unknownOnly: false },
+  nearbyUniverse: { label: '近邻宇宙 · 1,000 万–1 亿光年', minPc: 3066000, maxPc: 30660000, unknownOnly: false },
+  distant: { label: '远方 · ≥1 亿光年', minPc: 30660000, maxPc: null, unknownOnly: false },
+  unknown: { label: '距离未知', minPc: null, maxPc: null, unknownOnly: true },
+};
+
 async function readData(file) {
   const response = await fetch(new URL(`../data/${file}`, import.meta.url));
   if (!response.ok) throw new Error(`资料未能读取：${file}`);
@@ -27,13 +37,32 @@ function isHttps(value) {
 }
 
 export async function loadTargets() {
-  const [guides, clouds, bodies] = await Promise.all([
+  const [guides, clouds, bodies, distanceRecords] = await Promise.all([
     readData('featured.json'),
     readData('nebulae-structures.json'),
     readData('galaxies-stars.json'),
+    readData('distances.json'),
   ]);
+  const distances = new Map(
+    distanceRecords
+      .filter(
+        (record) =>
+          record &&
+          typeof record.id === 'string' &&
+          Number.isFinite(record.distancePc) &&
+          record.distancePc > 0 &&
+          (record.distanceQuality === 'catalog' || record.distanceQuality === 'approximate') &&
+          isHttps(record.sourceUrl),
+      )
+      .map((record) => {
+        const { sourceUrl, ...distance } = record;
+        return [record.id, { ...distance, distanceNote: record.note, distanceSourceUrl: sourceUrl }];
+      }),
+  );
+  const withDistance = (entry) => ({ ...entry, ...(distances.get(entry.id) || {}) });
   const ids = new Set();
-  const entries = [...clouds, ...bodies].flatMap((entry) => {
+  const entries = [...clouds, ...bodies].flatMap((rawEntry) => {
+    const entry = withDistance(rawEntry);
     if (
       !entry ||
       !entry.id ||
@@ -47,7 +76,7 @@ export async function loadTargets() {
     ids.add(entry.id);
     return [{ ...entry, curated: true, aliases: entry.aliases || [] }];
   });
-  return { targets: mergeTargets(guides, entries), entries };
+  return { targets: mergeTargets(guides.map(withDistance), entries), entries };
 }
 
 export function categoryOf(target) {
@@ -76,6 +105,39 @@ export function annotationTarget(entry) {
   };
 }
 
+export function distanceLightYears(target) {
+  return Number.isFinite(target?.distancePc) ? target.distancePc * 3.26156 : null;
+}
+
+export function formatDistance(target, { approximate = true } = {}) {
+  const lightYears = distanceLightYears(target);
+  if (!Number.isFinite(lightYears)) return '距离未知';
+  const prefix = approximate || target.distanceQuality === 'approximate' ? '约 ' : '';
+  if (lightYears < 10) return `${prefix}${lightYears.toFixed(1)} 光年`;
+  if (lightYears < 1000) return `${prefix}${Math.round(lightYears).toLocaleString('zh-CN')} 光年`;
+  if (lightYears < 1000000) return `${prefix}${(lightYears / 1000).toFixed(lightYears < 10000 ? 1 : 0)} 千光年`;
+  return `${prefix}${(lightYears / 1000000).toFixed(lightYears < 10000000 ? 1 : 0)} 百万光年`;
+}
+
+export function targetMatchesFilter(target, filter = {}) {
+  const category = filter.category || 'all';
+  if (category !== 'all' && categoryOf(target) !== category) return false;
+  const preset = DISTANCE_PRESETS[filter.distancePreset || 'all'] || DISTANCE_PRESETS.all;
+  const lightYears = distanceLightYears(target);
+  const hasDistance = Number.isFinite(lightYears);
+  if (preset.unknownOnly) return !hasDistance;
+  const minPc = Number.isFinite(filter.minPc) ? filter.minPc : preset.minPc;
+  const maxPc = Number.isFinite(filter.maxPc) ? filter.maxPc : preset.maxPc;
+  if (!hasDistance) return filter.includeUnknown !== false;
+  if (Number.isFinite(minPc) && target.distancePc < minPc) return false;
+  if (Number.isFinite(maxPc) && target.distancePc > maxPc) return false;
+  return true;
+}
+
+export function filterTargets(targets, filter = {}) {
+  return targets.filter((target) => targetMatchesFilter(target, filter));
+}
+
 const normalizeName = (value) => value.toLowerCase().replace(/[\s·'’_-]/g, '');
 
 function identifiers(target) {
@@ -92,6 +154,7 @@ function identifiers(target) {
 export function mergeTargets(guides, entries) {
   const targets = guides.map((guide) => ({ ...guide }));
   const additional = [];
+  const distanceFields = ['distancePc', 'distanceQuality', 'distanceNote', 'distanceSourceUrl'];
   for (const entry of entries) {
     const target = annotationTarget(entry);
     const ids = identifiers(target);
@@ -111,6 +174,11 @@ export function mergeTargets(guides, entries) {
         category: entry.category,
         annotationId: entry.id,
         aliases: [...new Set([...entry.aliases, entry.name])],
+        ...Object.fromEntries(
+          distanceFields
+            .filter((field) => entry[field] !== undefined)
+            .map((field) => [field, entry[field]]),
+        ),
       };
     }
   }
