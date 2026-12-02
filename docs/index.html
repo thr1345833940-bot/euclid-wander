@@ -21,6 +21,7 @@
           <path d="m16 16 4.2 4.2" />
         </symbol>
         <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" /></symbol>
+        <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6" /></symbol>
         <symbol id="i-star" viewBox="0 0 24 24">
           <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9Z" />
         </symbol>
@@ -114,6 +115,25 @@
         ><button class="filter" data-filter="star">恒星</button
         ><button class="filter" data-filter="structure">结构</button>
       </div>
+      <div class="distance-filter" aria-label="按距离筛选">
+        <label for="distance-filter">距离</label>
+        <select id="distance-filter">
+          <option value="all">所有距离</option>
+          <option value="nearby">近邻 · ≤100 光年</option>
+          <option value="milkyWay">银河系内 · 100–10 万光年</option>
+          <option value="localGroup">本地星系群 · 10 万–1,000 万光年</option>
+          <option value="nearbyUniverse">近邻宇宙 · 1,000 万–1 亿光年</option>
+          <option value="distant">远方 · ≥1 亿光年</option>
+          <option value="unknown">距离未知</option>
+        </select>
+        <div class="distance-custom">
+          <input id="distance-min" type="number" min="0" inputmode="decimal" placeholder="下限" aria-label="距离下限，单位光年" />
+          <span>–</span>
+          <input id="distance-max" type="number" min="0" inputmode="decimal" placeholder="上限" aria-label="距离上限，单位光年" />
+          <span>光年</span>
+        </div>
+        <label class="distance-unknown-label"><input id="distance-unknown" type="checkbox" checked />包括未知</label>
+      </div>
       <div class="target-list" id="target-list" aria-live="polite"></div>
       <footer class="sidebar-footer">
         <a href="https://github.com/thr1345833940-bot/euclid-wander/releases" target="_blank" rel="noopener noreferrer">项目版本</a>
@@ -135,6 +155,9 @@
       </div>
       <div class="map-topline">
         <div class="live-label"><span></span> REAL SKY, REAL WONDER</div>
+        <button class="map-small-button" id="back-button" title="还没有上一视野" disabled>
+          <svg><use href="#i-back" /></svg><span>上一视野</span>
+        </button>
         <button
           class="map-small-button annotations-toggle"
           id="annotations-toggle"
@@ -162,6 +185,7 @@
         <span class="card-kicker" id="object-eyebrow"></span>
         <h2 id="object-name"></h2>
         <p class="designation" id="object-designation"></p>
+        <p class="object-distance" id="object-distance"></p>
         <div id="object-body">
           <p class="object-description" id="object-description"></p>
           <div class="look-for">
@@ -180,9 +204,19 @@
             hidden
             >目录坐标与分类 ↗</a
           >
+          <a
+            id="distance-source"
+            class="coordinate-source"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            hidden
+            >距离资料 ↗</a
+          >
           <div class="object-actions">
             <button id="locate-button">
               <svg><use href="#i-crosshair" /></svg> 回到这里</button
+            ><button id="nearby-button">附近一站 ↗</button
             ><a id="object-source" href="#" target="_blank" rel="noopener noreferrer">原始资料 ↗</a>
           </div>
         </div>
@@ -224,7 +258,7 @@
         <select id="survey-select" aria-label="选择影像来源"></select>
         <div class="layer-bottom">
           <span id="layer-detail">影像按需加载</span
-          ><button id="layer-home" title="前往此图层的推荐区域">去看看 ↗</button>
+          ><button id="layer-home" title="前往此图层的推荐区域" hidden>去看看 ↗</button>
         </div>
         <p id="coverage-note" class="coverage-note" hidden></p>
       </section>
@@ -253,8 +287,13 @@
       </p>
       <h3>这次能看什么？</h3>
       <p>
-        本版接入经过验证的欧几里得影像和全天巡天。每个图层单独标明版本；最新 DR1
-        暂未接入。欧几里得仅覆盖部分天空，离开观测范围后可能出现空白，可切换 DSS2 全天底图。
+        本版接入欧几里得 Q1 深场、Q2 银河核球窗口，以及 DSS2、Pan-STARRS、SkyMapper、2MASS 和
+        AllWISE 等公开巡天。每个图层单独标明版本与波段；欧几里得 DR1 的完整科学数据产品仍未接入。
+        欧几里得局部图层离开观测范围后可能出现空白，可切换全天图层。
+      </p>
+      <p>
+        左侧可以同时按天体类别和距离范围筛选精选目标；距离以光年显示，资料卡会标明目录估计或近似值。
+        没有可靠统一距离的目标可以保留在“未知”中。切换图层只改变影像，不会改变天球位置。
       </p>
       <h3>真实影像，按需加载</h3>
       <p>

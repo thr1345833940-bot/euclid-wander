@@ -355,6 +355,66 @@ svg {
 .filter:hover {
   color: #e1e7de;
 }
+.distance-filter {
+  margin: 0 24px 13px;
+  padding: 10px 11px 9px;
+  border: 1px solid #566a6344;
+  border-radius: 6px;
+  background: #18232366;
+  color: #9eafa5;
+  font-size: 9px;
+}
+.distance-filter > label:first-child {
+  display: block;
+  margin-bottom: 6px;
+  color: #bacbbd;
+}
+.distance-filter select {
+  width: 100%;
+  padding: 6px 7px;
+  border: 1px solid #586f6b55;
+  border-radius: 4px;
+  color: #dfe8dc;
+  background: #263235;
+  font-size: 9px;
+}
+.distance-filter option {
+  color: var(--text);
+  background: #1c282b;
+}
+.distance-custom {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 7px;
+}
+.distance-custom input {
+  min-width: 0;
+  width: 70px;
+  padding: 5px 6px;
+  border: 1px solid #586f6b44;
+  border-radius: 4px;
+  color: #dfe8dc;
+  background: #202c2f;
+  font-size: 9px;
+}
+.distance-custom span:last-child {
+  margin-left: auto;
+  color: #80958b;
+}
+.distance-unknown-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 7px;
+  color: #91a39a;
+}
+.distance-unknown-label input {
+  width: 12px;
+  height: 12px;
+  margin: 0;
+  accent-color: var(--accent);
+}
 .target-list {
   overflow-y: auto;
   flex: 1;
@@ -545,6 +605,10 @@ svg {
   width: 13px;
   height: 13px;
 }
+.map-small-button:disabled {
+  opacity: 0.42;
+  cursor: default;
+}
 .object-card {
   position: absolute;
   top: 79px;
@@ -646,6 +710,7 @@ svg {
   justify-content: space-between;
   padding-top: 16px;
   font-size: 10px;
+  gap: 9px;
 }
 .object-actions button {
   display: flex;
@@ -661,6 +726,18 @@ svg {
 .object-actions a {
   color: #92a6a1;
   font-size: 9px;
+}
+.object-distance {
+  color: #b7cda9;
+  font-size: 9px;
+  line-height: 1.7;
+  margin: -12px 0 17px;
+}
+.object-distance:not(.is-known) {
+  color: #82958d;
+}
+.object-card .coordinate-source + .coordinate-source {
+  margin-left: 9px;
 }
 .reopen-card {
   position: absolute;

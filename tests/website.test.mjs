@@ -2,7 +2,14 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { parseTapRecords } from '../docs/js/catalog-client.js';
-import { mergeTargets, searchTargets } from '../docs/js/targets.js';
+import {
+  DISTANCE_PRESETS,
+  filterTargets,
+  formatDistance,
+  mergeTargets,
+  searchTargets,
+} from '../docs/js/targets.js';
+import { SURVEYS } from '../docs/js/surveys.js';
 
 const load = (name) =>
   JSON.parse(readFileSync(new URL(`../docs/data/${name}.json`, import.meta.url), 'utf8'));
@@ -83,4 +90,88 @@ test('all published annotations have unique IDs and traceable source coordinates
     }
     if (annotation.category === 'structure') assert.ok(annotation.positionNote, annotation.id);
   }
+});
+
+test('distance records are unique, traceable, and cover the published target IDs', () => {
+  const records = load('distances');
+  const annotationIds = new Set([
+    ...load('galaxies-stars').map(({ id }) => id),
+    ...load('nebulae-structures').map(({ id }) => id),
+  ]);
+  const knownIds = new Set([...load('featured').map(({ id }) => id), ...annotationIds]);
+  const ids = new Set();
+  for (const record of records) {
+    assert.ok(!ids.has(record.id), `duplicate distance record: ${record.id}`);
+    ids.add(record.id);
+    assert.ok(knownIds.has(record.id), `distance record points to unknown target: ${record.id}`);
+    assert.ok(Number.isFinite(record.distancePc) && record.distancePc > 0, record.id);
+    assert.ok(['catalog', 'approximate'].includes(record.distanceQuality), record.id);
+    assert.equal(new URL(record.sourceUrl).protocol, 'https:', record.id);
+  }
+  assert.deepEqual(ids, annotationIds);
+});
+
+test('category and distance filters retain unknown-distance targets by default', () => {
+  const targets = [
+    { id: 'near-star', category: 'star', distancePc: 2 },
+    { id: 'far-galaxy', category: 'galaxy', distancePc: 80000000 },
+    { id: 'unknown-nebula', category: 'nebula' },
+  ];
+  assert.deepEqual(
+    filterTargets(targets, { category: 'star', distancePreset: 'all' }).map(({ id }) => id),
+    ['near-star'],
+  );
+  assert.deepEqual(
+    filterTargets(targets, { distancePreset: 'nearby', includeUnknown: false }).map(({ id }) => id),
+    ['near-star'],
+  );
+  assert.deepEqual(
+    filterTargets(targets, { distancePreset: 'unknown' }).map(({ id }) => id),
+    ['unknown-nebula'],
+  );
+  assert.equal(formatDistance(targets[0]), '约 6.5 光年');
+  assert.ok(DISTANCE_PRESETS.distant.minPc > DISTANCE_PRESETS.nearby.maxPc);
+});
+
+test('guide IDs retain inherited distance metadata when matched to annotation IDs', () => {
+  const guide = {
+    id: 'm78',
+    name: 'M78 恒星育婴室',
+    designation: 'Messier 78 · NGC 2068',
+    type: '星云 · 恒星形成区',
+    category: 'nebula',
+  };
+  const entry = {
+    id: 'nebula-m78',
+    name: 'M78',
+    aliases: ['NGC 2068'],
+    category: 'nebula',
+    subtype: '反射星云',
+    ra: 86.69,
+    dec: -0.015,
+    distancePc: 400,
+    distanceQuality: 'approximate',
+    distanceNote: '按猎户座分子云距离估计',
+    distanceSourceUrl: 'https://example.com/distance',
+  };
+  const [merged] = mergeTargets([guide], [entry]);
+  assert.equal(merged.id, 'm78');
+  assert.equal(merged.annotationId, 'nebula-m78');
+  assert.equal(merged.distancePc, 400);
+  assert.equal(merged.distanceSourceUrl, entry.distanceSourceUrl);
+});
+
+test('survey registry keeps published IDs and exposes verified public layer metadata', () => {
+  const ids = SURVEYS.map(({ id }) => id);
+  assert.deepEqual(ids.slice(0, 5), ['edfn', 'edff', 'edfs', 'dss', 'panstarrs']);
+  assert.equal(new Set(ids).size, ids.length);
+  for (const survey of SURVEYS) {
+    assert.ok(survey.name && survey.detail && survey.credit, survey.id);
+    assert.ok(survey.urls.every((url) => new URL(url).protocol === 'https:'), survey.id);
+    assert.ok(survey.coverage, survey.id);
+  }
+  assert.deepEqual(
+    ['skymapper', 'twomass', 'allwise', 'euclid-q2-bulge'].every((id) => ids.includes(id)),
+    true,
+  );
 });
